@@ -1,0 +1,49 @@
+{
+  "id": "riso",
+  "numero": "01",
+  "nom": "Riso",
+  "fonts": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400..700&family=Space+Mono:wght@400;700&display=swap",
+  "pied": "Harness Studio · planche riso · test du 23/11",
+  "claims": {
+    "02": {
+      "h2": "On agit en bleu et on envoie en vert.",
+      "p": "Le vert n'existe qu'en surimpression bleu sur jaune. Il est réservé au geste qui fait partir quelque chose."
+    },
+    "03": {
+      "h2": "Un statut se lit sans la couleur.",
+      "p": "Chaque pastille porte un mot et un signe. Le rouge de surimpression ne sert qu'aux formes d'alerte."
+    },
+    "04": {
+      "h2": "Les surfaces sont des aplats, pas des cadres.",
+      "p": "Une carte se distingue par sa trame. Une seule carte pleine par écran porte l'action principale."
+    },
+    "05": {
+      "h2": "Les chiffres s'impriment en gros, en trois encres.",
+      "p": "Les séries alternent bleu, rose et jaune ; leurs recouvrements se lisent comme des surimpressions."
+    }
+  },
+  "refonte": {
+    "label": "Harness Studio · Planche 01 · Riso · Refonte",
+    "titre": "Les mêmes composants refont les trois apps.",
+    "lead": "Aucun écran n'a été dessiné à la main : chaque bloc vient de <span class=\"mono\">planche.css</span>, et les couleurs ne sortent que de <span class=\"mono\">tokens.css</span>. Les données sont fictives.",
+    "avant_aevum": "Avant : noir, orange et néon. Après : le même écran, à l'encre.",
+    "avant_cockpit": "Avant : crème et serif, cadres fins. Après : aplats, un seul panneau jaune pour le go.",
+    "avant_mm": "Avant : beige, serif et pastilles rouges. Après : barre bleue, parcours jaune, statuts en mots.",
+    "pied": "Harness Studio · refonte riso · test du 23/11"
+  },
+  "controles": {
+    "modele": "riso",
+    "bordures": false,
+    "rayons": null,
+    "polices_max": 3,
+    "texte_interdit": [
+      "b-100",
+      "b-60",
+      "b-30",
+      "b-15",
+      "ink-b",
+      "over-bc",
+      "alert"
+    ]
+  }
+}

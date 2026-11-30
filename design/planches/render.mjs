@@ -1,0 +1,12 @@
+import { createRequire } from 'node:module'; const { chromium } = createRequire(import.meta.url)('playwright');
+import path from 'node:path';
+const [,, file, out, width='1600', dsf='1'] = process.argv;
+const b = await chromium.launch();
+const p = await b.newPage({ viewport: { width: +width, height: 900 }, deviceScaleFactor: +dsf });
+await p.goto('file://' + path.resolve(file), { waitUntil: 'networkidle' });
+await p.evaluate(() => document.fonts.ready);
+await p.waitForTimeout(400);
+await p.screenshot({ path: out, fullPage: true });
+const fams = await p.evaluate(() => [...document.fonts].filter(f => f.status === 'loaded').map(f => f.family + ' ' + f.weight));
+console.log('fonts loaded:', [...new Set(fams)].join(' | '));
+await b.close();

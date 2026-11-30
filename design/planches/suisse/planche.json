@@ -1,0 +1,27 @@
+{
+  "id": "suisse",
+  "numero": "03",
+  "nom": "Suisse éditorial",
+  "fonts": "https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap",
+  "pied": "Harness Studio · planche suisse éditorial · test du 24/11",
+  "claims": {
+    "02": {"h2": "Une seule action est rouge.", "p": "Le noir sert à agir, le blanc à proposer, le rouge au geste qui fait partir quelque chose. Il n'y en a qu'un par écran."},
+    "03": {"h2": "Un statut est un mot, pas une couleur.", "p": "Plein, vide, barré : trois signes en noir suffisent. Le rouge n'apparaît que pour ce qui bloque."},
+    "04": {"h2": "Les surfaces sont séparées par des filets.", "p": "Un pixel noir, aucun arrondi, aucune ombre. Le gris clair reprend les colonnes de la grille."},
+    "05": {"h2": "Les chiffres se lisent comme des titres.", "p": "Composés très grands, en noir, alignés à gauche sur la grille. Le rouge marque la valeur à retenir."}
+  },
+  "refonte": {
+    "label": "Harness Studio · Planche 03 · Suisse éditorial · Refonte",
+    "titre": "Les mêmes composants, posés sur une grille.",
+    "lead": "Même balisage que les planches riso et Bauhaus : seuls <span class=\"mono\">tokens.css</span> et <span class=\"mono\">planche.css</span> changent. Les données sont fictives.",
+    "avant_aevum": "Avant : noir, orange et néon. Après : noir et blanc, le chiffre de la série en rouge.",
+    "avant_cockpit": "Avant : crème et serif. Après : filets d'un pixel, un seul bouton rouge, celui du go.",
+    "avant_mm": "Avant : beige, serif et pastilles rouges. Après : tableau à filets, statuts en mots.",
+    "pied": "Harness Studio · refonte suisse éditorial · test du 24/11"
+  },
+  "controles": {
+    "modele": "palette", "couleurs_max": 6, "bordures": true, "polices_max": 2,
+    "texte_interdit": ["hair"], "texte_centre": false,
+    "rayons": ["0px", "50%"], "rayons_exempt": [".phone", ".scr"]
+  }
+}

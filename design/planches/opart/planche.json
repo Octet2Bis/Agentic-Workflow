@@ -1,0 +1,27 @@
+{
+  "id": "opart",
+  "numero": "09",
+  "nom": "Op art",
+  "fonts": "https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Red+Hat+Mono:wght@400;500;600&display=swap",
+  "pied": "Harness Studio · planche op art · test du 24/11",
+  "claims": {
+    "02": {"h2": "Une action, un disque ou une pilule.", "p": "Noir pour agir. Le bouton go est jaune et cerclé deux fois : c'est le seul qui fait partir quelque chose."},
+    "03": {"h2": "Le bleu dit fait, le jaune dit à toi.", "p": "Pilule bleue : validé. Pilule jaune : ton geste. Pilule barrée : écartée. Le rouge reste dans les formes."},
+    "04": {"h2": "Un bloc important a son écho.", "p": "Filet noir de 2,5 px, angles droits, et deux contours décalés derrière. La carte jaune est celle qui attend ton go."},
+    "05": {"h2": "Des chiffres en mono, des courbes en cercles.", "p": "Les jauges sont des anneaux concentriques. Les couleurs se multiplient quand les formes se croisent."}
+  },
+  "refonte": {
+    "label": "Harness Studio · Planche 09 · Op art · Refonte",
+    "titre": "Les mêmes composants, en cercles.",
+    "lead": "Même balisage que les autres planches : seuls <span class=\"mono\">tokens.css</span> et <span class=\"mono\">planche.css</span> changent. Les données sont fictives.",
+    "avant_aevum": "Avant : noir, orange et néon. Après : blanc cassé, cercles en surimpression, la série en bleu.",
+    "avant_cockpit": "Avant : crème et serif. Après : filets noirs, échos derrière la carte qui attend ton go.",
+    "avant_mm": "Avant : beige, serif et pastilles rouges. Après : tableau à angles droits, statuts en pilules bleues et jaunes.",
+    "pied": "Harness Studio · refonte op art · test du 24/11"
+  },
+  "controles": {
+    "modele": "palette", "couleurs_max": 6, "bordures": true, "polices_max": 2,
+    "texte_interdit": ["red"],
+    "rayons": ["0px", "50%", "999px"], "rayons_exempt": [".phone", ".scr"]
+  }
+}

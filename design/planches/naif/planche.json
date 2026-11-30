@@ -1,0 +1,26 @@
+{
+  "id": "naif",
+  "numero": "05",
+  "nom": "Naïf",
+  "fonts": "https://fonts.googleapis.com/css2?family=Gluten:wght@400..800&family=Mali:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap",
+  "pied": "Harness Studio · planche naïve · test du 24/11",
+  "claims": {
+    "02": {"h2": "On agit en bleu, on envoie en tomate.", "p": "Chaque bouton est une forme cernée de noir. Le seul qui fait partir quelque chose est tomate, et il penche un peu."},
+    "03": {"h2": "Un statut a une couleur de crayon.", "p": "Herbe : c'est bon. Soleil : à vérifier. Rose et barré : écarté. Le mot reste toujours écrit."},
+    "04": {"h2": "Chaque surface est découpée à la main.", "p": "Des bords irréguliers, un trait noir, un aplat franc. Le jaune marque l'endroit où l'on attend ton geste."},
+    "05": {"h2": "Les chiffres se dessinent aussi.", "p": "Barres cernées, jours en pastilles, pétales de couleur : les graphiques gardent le trait du feutre."}
+  },
+  "refonte": {
+    "label": "Harness Studio · Planche 05 · Naïf · Refonte",
+    "titre": "Les mêmes composants, tracés au feutre.",
+    "lead": "Même balisage que les autres planches : seuls <span class=\"mono\">tokens.css</span> et <span class=\"mono\">planche.css</span> changent. Les données sont fictives.",
+    "avant_aevum": "Avant : noir, orange et néon. Après : crème, feutre noir et pétales de couleur.",
+    "avant_cockpit": "Avant : crème et serif. Après : cartes découpées à la main, un seul bouton tomate pour le go.",
+    "avant_mm": "Avant : beige, serif et pastilles rouges. Après : statuts en couleurs de crayon, toujours écrits.",
+    "pied": "Harness Studio · refonte naïve · test du 24/11"
+  },
+  "controles": {
+    "modele": "palette", "couleurs_max": 8, "bordures": true, "polices_max": 3,
+    "texte_interdit": []
+  }
+}

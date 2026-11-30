@@ -1,0 +1,27 @@
+{
+  "id": "retro",
+  "numero": "08",
+  "nom": "Rétro",
+  "fonts": "https://fonts.googleapis.com/css2?family=Yellowtail&family=Righteous&family=Rubik:wght@400;500;600;700&display=swap",
+  "pied": "Harness Studio · planche rétro · test du 24/11",
+  "claims": {
+    "02": {"h2": "Toutes les actions sont des pilules.", "p": "Rouge à double filet crème pour agir. Le seul bouton jaune est celui qui fait partir quelque chose."},
+    "03": {"h2": "Un statut s'affiche comme une enseigne.", "p": "Pilule pleine : c'est bon. Pilule jaune : à toi. Pilule barrée : écartée. Le mot est toujours écrit."},
+    "04": {"h2": "Chaque bloc est une vitrine arrondie.", "p": "Filet rouge de 3 px, coins à 22 px, ombre en trame de points. Le jaune signale l'endroit où l'on attend ton geste."},
+    "05": {"h2": "Les chiffres se lisent comme des prix.", "p": "En capitales rondes, posés sur des pilules. Les graphiques gardent la trame de points pour les ombres."}
+  },
+  "refonte": {
+    "label": "Harness Studio · Planche 08 · Rétro · Refonte",
+    "titre": "Les mêmes composants, en enseigne.",
+    "lead": "Même balisage que les autres planches : seuls <span class=\"mono\">tokens.css</span> et <span class=\"mono\">planche.css</span> changent. Les données sont fictives.",
+    "avant_aevum": "Avant : noir, orange et néon. Après : crème, pilules rouges, la semaine en pastilles rondes.",
+    "avant_cockpit": "Avant : crème et serif. Après : vitrines arrondies, un seul bouton jaune pour le go.",
+    "avant_mm": "Avant : beige, serif et pastilles rouges. Après : tableau en vitrine, statuts en pilules.",
+    "pied": "Harness Studio · refonte rétro · test du 24/11"
+  },
+  "controles": {
+    "modele": "palette", "couleurs_max": 4, "bordures": true, "polices_max": 3,
+    "texte_interdit": [],
+    "rayons": ["0px", "14px", "17px", "19px", "22px", "48px", "50%", "999px"], "rayons_exempt": [".phone", ".scr"]
+  }
+}

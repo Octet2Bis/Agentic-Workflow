@@ -1,0 +1,36 @@
+/* ============================================================
+   Planche 05 · Naïf — tokens
+   Crème, un feutre noir, cinq couleurs franches. Rien n'est droit.
+   Changer de marque = changer ce premier bloc.
+   ============================================================ */
+:root{
+  /* --- Bloc à personnaliser ------------------------------------ */
+  --paper:   #FFF4E0;  /* crème : le papier */
+  --paper-2: #FFE7BD;  /* beurre : champs, surfaces */
+  --ink:     #1F1A17;  /* feutre noir : traits, texte */
+  --blue:    #3A5BFF;  /* bleu : agir */
+  --red:     #FF5B3A;  /* tomate : envoyer */
+  --yellow:  #FFD23F;  /* soleil : attendre */
+  --green:   #46C46E;  /* herbe : c'est bon */
+  --pink:    #FFA8D0;  /* rose : refusé, doux */
+  --font-display: "Gluten", cursive;      /* crier */
+  --font-text:    "Mali", sans-serif;     /* lire */
+  --font-hand:    "Caveat", cursive;      /* annoter */
+
+  /* --- Rôles ---------------------------------------------------- */
+  --text: var(--ink);
+  --on-solid: var(--paper);
+  --line: 2.5px solid var(--ink);
+  /* bords tracés à la main : rayons volontairement irréguliers */
+  --wob-1: 255px 18px 225px 15px / 15px 225px 18px 255px;
+  --wob-2: 18px 225px 15px 255px / 255px 15px 225px 18px;
+  --wob-3: 30px 8px 26px 10px / 10px 26px 8px 30px;
+  --wob-4: 9px 22px 12px 24px / 22px 10px 24px 9px;
+
+  /* --- Échelles ---------------------------------------------------- */
+  --fs-giant: 250px; --fs-display: 72px; --fs-h1: 50px; --fs-h2: 32px;
+  --fs-h3: 22px; --fs-body: 17px; --fs-small: 14.5px; --fs-label: 12.5px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --radius: 14px;
+}

@@ -1,0 +1,27 @@
+{
+  "id": "typo",
+  "numero": "04",
+  "nom": "Typo expérimentale",
+  "fonts": "https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,400..900&family=Newsreader:opsz,wght@6..72,400..600&family=JetBrains+Mono:wght@400;500;700&display=swap",
+  "pied": "Harness Studio · planche typo expérimentale · test du 24/11",
+  "claims": {
+    "02": {"h2": "Le go est le seul mot écrit en large.", "p": "Tout bouton est un aplat noir à lettres orange. Celui qui fait partir quelque chose s'étire en largeur 150 : on le voit avant de le lire."},
+    "03": {"h2": "Un statut tient entre crochets.", "p": "[validée], [à vérifier], [écartée] : du mono, du noir, un trait qui barre. Aucune couleur de plus."},
+    "04": {"h2": "Les surfaces sont des aplats, sans cadre.", "p": "Noir plein pour ce qui compte, orange clair pour ce qu'on remplit. Un filet de deux pixels quand il faut séparer."},
+    "05": {"h2": "Les chiffres sont composés comme des titres.", "p": "En largeur 150, graisse 900, interligne serré. Les graphiques sont au trait, comme le dessin de la planche."}
+  },
+  "refonte": {
+    "label": "Harness Studio · Planche 04 · Typo expérimentale · Refonte",
+    "titre": "MÊMES COMPOSANTS, AUTRE VOIX.",
+    "lead": "Même balisage que les autres planches : seuls <span class=\"mono\">tokens.css</span> et <span class=\"mono\">planche.css</span> changent. Les données sont fictives.",
+    "avant_aevum": "Avant : noir, orange et néon. Après : orange plein, le chiffre de la série en largeur 150.",
+    "avant_cockpit": "Avant : crème et serif. Après : titres serrés, statuts entre crochets, un seul go étiré.",
+    "avant_mm": "Avant : beige, serif et pastilles rouges. Après : tableau sur orange, étapes en aplats noirs.",
+    "pied": "Harness Studio · refonte typo expérimentale · test du 24/11"
+  },
+  "controles": {
+    "modele": "palette", "couleurs_max": 3, "bordures": true, "polices_max": 3,
+    "texte_interdit": [],
+    "rayons": ["0px", "50%"], "rayons_exempt": [".phone", ".scr"]
+  }
+}

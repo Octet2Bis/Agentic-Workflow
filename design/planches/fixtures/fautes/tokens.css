@@ -1,0 +1,8 @@
+/* Faute T1 : --a-60 ne correspond pas à la trame recalculée */
+:root{
+  --paper:#F2EDE4; --ink-a:#3255A4; --ink-b:#FF48B0; --ink-c:#FFE800;
+  --a-100:#2F4F93; --a-60:#112233; --a-30:#B8BECC; --a-15:#D5D5D8;
+  --b-100:#F2439D; --b-60:#F287BA; --b-30:#F2BACF; --b-15:#F2D3D9;
+  --c-100:#F2D800; --c-60:#F2E05B; --c-30:#F2E7A0; --c-15:#F2EAC2;
+  --over-ac:#2F4800; --over-bc:#F23D00; --over-ab:#2F1665;
+}

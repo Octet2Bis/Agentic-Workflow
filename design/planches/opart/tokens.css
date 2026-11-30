@@ -1,0 +1,32 @@
+/* ============================================================
+   Planche 09 · Op art — tokens
+   Trois primaires qui se superposent en multiplication sur un blanc cassé,
+   des cercles et leurs échos. Changer de marque = changer ce premier bloc.
+   ============================================================ */
+:root{
+  /* --- Bloc à personnaliser ------------------------------------ */
+  --paper:   #F3F0E8;  /* blanc cassé : le fond */
+  --paper-2: #E6E1D4;  /* gris chaud : surfaces */
+  --ink:     #151515;  /* noir : texte, filets */
+  --blue:    #1F5FAE;  /* bleu : c'est fait, c'est validé */
+  --red:     #E2382B;  /* rouge : formes seulement, jamais de petit texte dessus */
+  --yellow:  #F7D51D;  /* jaune : ton geste attendu */
+  --font-display: "Archivo", sans-serif;
+  --font-mono:    "Red Hat Mono", monospace;
+
+  /* --- Rôles ---------------------------------------------------- */
+  --text: var(--ink);
+  --on-solid: var(--paper);
+  --line: 2.5px solid var(--ink);
+  --echo: 7px 7px 0 -2.5px var(--paper), 7px 7px 0 0 var(--ink), 14px 14px 0 -2.5px var(--paper), 14px 14px 0 0 var(--ink);
+  --echo-sm: 5px 5px 0 -2px var(--paper), 5px 5px 0 0 var(--ink);
+  --rings: repeating-radial-gradient(circle at 50% 50%, var(--ink) 0 2px, transparent 2px 9px);
+  --wide: "wdth" 125; --narrow: "wdth" 62;
+
+  /* --- Échelles ---------------------------------------------------- */
+  --fs-giant: 190px; --fs-display: 76px; --fs-h1: 50px; --fs-h2: 30px;
+  --fs-h3: 21px; --fs-body: 17px; --fs-small: 14.5px; --fs-label: 12.5px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --radius: 0px;
+}

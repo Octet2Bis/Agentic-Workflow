@@ -1,0 +1,44 @@
+/* ============================================================
+   Planche 01 · Riso — tokens
+   Trois tambours d'encre sur un papier naturel. Toute couleur de
+   la planche est une encre, une trame ou une surimpression de deux
+   encres (multiplication sur le papier). Changer de marque = changer
+   ce premier bloc ; le contrôle recalcule trames et surimpressions.
+   ============================================================ */
+:root{
+  /* --- Bloc à personnaliser ------------------------------------ */
+  --paper:      #F2EDE4;  /* papier naturel 90 g */
+  --ink-a:      #3255A4;  /* encre A · Medium Blue : texte et traits */
+  --ink-b:      #FF48B0;  /* encre B · Fluorescent Pink : formes, jamais de texte */
+  --ink-c:      #FFE800;  /* encre C · Yellow : aplats, surlignage */
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-text:    "Instrument Sans", sans-serif;
+  --font-mono:    "Space Mono", monospace;
+
+  /* --- Calculé (ne pas éditer à la main : check.mjs le vérifie) -- */
+  /* encre imprimée sur le papier, puis trames 60 / 30 / 15 % */
+  --a-100:#2F4F93; --a-60:#7D8EB3; --a-30:#B8BECC; --a-15:#D5D5D8;
+  --b-100:#F2439D; --b-60:#F287BA; --b-30:#F2BACF; --b-15:#F2D3D9;
+  --c-100:#F2D800; --c-60:#F2E05B; --c-30:#F2E7A0; --c-15:#F2EAC2;
+  /* surimpressions (deux passages) */
+  --over-ac:#2F4800;  /* bleu × jaune  = vert  : « ok », « go » */
+  --over-bc:#F23D00;  /* rose × jaune  = rouge : formes d'alerte, jamais de petit texte */
+  --over-ab:#2F1665;  /* bleu × rose   = violet : texte fort sur aplat rose */
+
+  /* --- Rôles ---------------------------------------------------- */
+  --text:        var(--a-100);
+  --text-strong: var(--over-ab);
+  --on-solid:    var(--paper);
+  --ok:          var(--over-ac);
+  --alert:       var(--over-bc);
+  --misreg:      3px 2px;           /* décalage de repérage, 4 px max */
+  --grain-opacity: .38;
+
+  /* --- Échelles --------------------------------------------------- */
+  --fs-giant: 200px; --fs-display: 72px; --fs-h1: 44px; --fs-h2: 30px;
+  --fs-h3: 21px; --fs-body: 17px; --fs-small: 14.5px; --fs-label: 12.5px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --radius: 10px; --radius-pill: 999px;
+  --rule: 2px;                       /* seuls traits permis : soulignés et séparateurs */
+}

@@ -1,0 +1,33 @@
+/* ============================================================
+   Planche 10 · Isométrique — tokens
+   Des blocs en volume, des capitales condensées posées sur leurs faces.
+   Changer de marque = changer ce premier bloc.
+   ============================================================ */
+:root{
+  /* --- Bloc à personnaliser ------------------------------------ */
+  --paper:  #F4F2EC;  /* blanc cassé : le sol */
+  --ink:    #101010;  /* noir : texte, faces d'ombre */
+  --green:  #14A05E;  /* vert : c'est fait */
+  --yellow: #FFC400;  /* jaune : ton geste attendu */
+  --blue:   #2337D6;  /* bleu : actions, liens forts */
+  --red:    #EE3A1C;  /* rouge : alerte, refus */
+  --font-display: "Anton", sans-serif;            /* annoncer, en capitales */
+  --font-cond:    "Barlow Condensed", sans-serif; /* étiquettes */
+  --font-text:    "Barlow", sans-serif;           /* lire */
+
+  /* --- Rôles ---------------------------------------------------- */
+  --text: var(--ink);
+  --on-solid: var(--paper);
+  --line: 3px solid var(--ink);
+  /* extrusion : le bloc sort de la page vers la droite et le bas */
+  --ex: 1px 1px 0 var(--ink),2px 2px 0 var(--ink),3px 3px 0 var(--ink),4px 4px 0 var(--ink),5px 5px 0 var(--ink),6px 6px 0 var(--ink),7px 7px 0 var(--ink),8px 8px 0 var(--ink);
+  --ex-sm: 1px 1px 0 var(--ink),2px 2px 0 var(--ink),3px 3px 0 var(--ink),4px 4px 0 var(--ink);
+  --ex-lg: 1px 1px 0 var(--ink),2px 2px 0 var(--ink),3px 3px 0 var(--ink),4px 4px 0 var(--ink),5px 5px 0 var(--ink),6px 6px 0 var(--ink),7px 7px 0 var(--ink),8px 8px 0 var(--ink),9px 9px 0 var(--ink),10px 10px 0 var(--ink),11px 11px 0 var(--ink),12px 12px 0 var(--ink),13px 13px 0 var(--ink),14px 14px 0 var(--ink);
+
+  /* --- Échelles ---------------------------------------------------- */
+  --fs-giant: 200px; --fs-display: 86px; --fs-h1: 58px; --fs-h2: 34px;
+  --fs-h3: 22px; --fs-body: 17px; --fs-small: 14.5px; --fs-label: 14px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --radius: 0px;
+}

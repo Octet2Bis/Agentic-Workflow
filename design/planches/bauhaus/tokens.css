@@ -1,0 +1,31 @@
+/* ============================================================
+   Planche 02 · Bauhaus — tokens
+   Trois primaires, le noir et le crème. Trois formes : le cercle,
+   le carré, le triangle. Changer de marque = changer ce premier bloc.
+   ============================================================ */
+:root{
+  /* --- Bloc à personnaliser ------------------------------------ */
+  --paper:   #F1EBDC;  /* crème */
+  --paper-2: #E2D9C4;  /* crème foncé : surfaces secondaires */
+  --ink:     #141414;  /* noir : texte, barres, filets */
+  --red:     #C22318;  /* rouge : envoyer, refuser, alerte */
+  --yellow:  #F3C014;  /* jaune : surfaces de mise en avant, jamais de texte */
+  --blue:    #1D4C9C;  /* bleu : agir, valider */
+  --font-display: "Jost", sans-serif;
+  --font-text:    "Jost", sans-serif;
+  --font-mono:    "DM Mono", monospace;
+
+  /* --- Rôles ---------------------------------------------------- */
+  --text: var(--ink);
+  --on-solid: var(--paper);
+  --line: 3px solid var(--ink);
+  --line-thin: 2px solid var(--ink);
+
+  /* --- Échelles --------------------------------------------------- */
+  --fs-giant: 210px; --fs-display: 72px; --fs-h1: 46px; --fs-h2: 30px;
+  --fs-h3: 21px; --fs-body: 17px; --fs-small: 14.5px; --fs-label: 12.5px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --radius: 0px;   /* angles droits… */
+  --round: 50%;    /* …ou cercles parfaits, rien entre les deux */
+}

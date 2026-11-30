@@ -1,0 +1,27 @@
+{
+  "id": "bauhaus",
+  "numero": "02",
+  "nom": "Bauhaus",
+  "fonts": "https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap",
+  "pied": "Harness Studio · planche bauhaus · test du 24/11",
+  "claims": {
+    "02": {"h2": "on agit en bleu, on envoie en rouge.", "p": "Le noir sert aux actions neutres. Le rouge est réservé au geste qui fait partir quelque chose ou qui l'arrête."},
+    "03": {"h2": "un statut se lit par sa forme.", "p": "Cercle bleu : c'est bon. Triangle jaune : à vérifier. Carré rouge : refusé. La couleur ne fait que doubler la forme."},
+    "04": {"h2": "chaque surface est un carré cerné de noir.", "p": "Un filet de 3 px, aucun arrondi. La surface jaune signale l'endroit où l'on attend ton geste."},
+    "05": {"h2": "les chiffres se composent en formes pleines.", "p": "Barres, pétales et jours de la semaine reprennent les trois primaires, cernés de noir comme sur une affiche."}
+  },
+  "refonte": {
+    "label": "Harness Studio · Planche 02 · Bauhaus · Refonte",
+    "titre": "les mêmes composants, refaits en formes pures.",
+    "lead": "Même balisage que la planche riso : seuls <span class=\"mono\">tokens.css</span> et <span class=\"mono\">planche.css</span> changent. Les données sont fictives.",
+    "avant_aevum": "Avant : noir, orange et néon. Après : rouge, bleu, jaune, et des formes qui disent l'état.",
+    "avant_cockpit": "Avant : crème et serif. Après : cadres noirs, un seul bloc jaune pour le go.",
+    "avant_mm": "Avant : beige, serif et pastilles rouges. Après : barre noire, statuts en cercles, triangles et carrés.",
+    "pied": "Harness Studio · refonte bauhaus · test du 24/11"
+  },
+  "controles": {
+    "modele": "palette", "couleurs_max": 6, "bordures": true, "polices_max": 2,
+    "texte_interdit": ["yellow"],
+    "rayons": ["0px", "50%"], "rayons_exempt": [".phone", ".scr"]
+  }
+}

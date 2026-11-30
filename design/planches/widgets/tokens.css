@@ -1,0 +1,39 @@
+/* ============================================================
+   Planche 07 · Widgets — tokens
+   Fond graphite, tuiles noires arrondies, panneaux de couleur vive.
+   Rayon extérieur = rayon intérieur + marge (34 = 24 + 10).
+   Changer de marque = changer ce premier bloc.
+   ============================================================ */
+:root{
+  /* --- Bloc à personnaliser ------------------------------------ */
+  --bg:     #2A2A2A;  /* graphite : le fond */
+  --tile:   #0B0B0B;  /* noir : les tuiles, le texte sur couleur */
+  --ink:    #EDEDED;  /* blanc cassé : le texte sur noir, panneau clair */
+  --sky:    #5CC2FF;  /* ciel : information */
+  --orange: #FF9A1F;  /* orange : à toi, en attente */
+  --red:    #FF4122;  /* rouge : refusé, urgent */
+  --yellow: #FFE11A;  /* jaune : sélection, mise en avant */
+  --blue:   #1F5AE0;  /* bleu : agir */
+  --green:  #3DDC6E;  /* vert : c'est bon, envoyer */
+  --mist:   #B4CAD5;  /* brume : panneau calme */
+  --font-display: "Geist", sans-serif;
+  --font-text:    "Geist", sans-serif;
+  --font-mono:    "Geist Mono", monospace;
+
+  /* --- Rôles ---------------------------------------------------- */
+  --text: var(--ink);
+  --on-color: var(--tile);
+  --r-out: 34px;  /* tuile */
+  --r-in: 24px;   /* panneau dans une tuile : 34 − 10 */
+  --r-ctl: 18px;  /* champ */
+  --r-sm: 14px;
+  --gap-in: 10px;
+  --pill: 999px;
+
+  /* --- Échelles ---------------------------------------------------- */
+  --fs-giant: 210px; --fs-display: 76px; --fs-h1: 50px; --fs-h2: 30px;
+  --fs-h3: 20px; --fs-body: 17px; --fs-small: 14.5px; --fs-label: 12.5px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --radius: 24px;
+}

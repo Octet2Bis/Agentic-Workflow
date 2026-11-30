@@ -1,0 +1,28 @@
+/* ============================================================
+   Planche 11 · Bichromie — tokens
+   Deux encres : un rose saumon et un vert profond. Les nuances naissent
+   de trames de points, jamais d'une troisième couleur.
+   Changer de marque = changer ce premier bloc.
+   ============================================================ */
+:root{
+  /* --- Bloc à personnaliser ------------------------------------ */
+  --salmon:   #F7C4B2;  /* rose saumon : le papier */
+  --salmon-2: #F3B6A1;  /* saumon soutenu : surfaces */
+  --green:    #0E5428;  /* vert profond : l'encre */
+  --font: "Outfit", sans-serif;
+
+  /* --- Rôles ---------------------------------------------------- */
+  --text: var(--green);
+  --on-solid: var(--salmon);
+  --line: 2px solid var(--green);
+  --stip-1: radial-gradient(var(--green) 1px, transparent 1.4px) 0 0 / 7px 7px;   /* clair */
+  --stip-2: radial-gradient(var(--green) 1.6px, transparent 2px) 0 0 / 6px 6px;    /* moyen */
+  --stip-3: radial-gradient(var(--green) 2.1px, transparent 2.5px) 0 0 / 5px 5px;  /* dense */
+
+  /* --- Échelles ---------------------------------------------------- */
+  --fs-giant: 170px; --fs-display: 72px; --fs-h1: 48px; --fs-h2: 30px;
+  --fs-h3: 21px; --fs-body: 17px; --fs-small: 14.5px; --fs-label: 12.5px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --radius: 0px;
+}

@@ -1,0 +1,30 @@
+/* ============================================================
+   Planche 08 · Rétro — tokens
+   Une enseigne : rouge brique sur crème, un jaune de bandeau, une écriture script.
+   Changer de marque = changer ce premier bloc.
+   ============================================================ */
+:root{
+  /* --- Bloc à personnaliser ------------------------------------ */
+  --cream:   #EEE5D6;  /* crème : la vitrine */
+  --cream-2: #E2D4BE;  /* crème foncé : surfaces */
+  --red:     #961B24;  /* rouge brique : l'encre, les pilules */
+  --yellow:  #F2C230;  /* jaune : bandeau, ton geste attendu */
+  --font-script:  "Yellowtail", cursive;   /* accueillir */
+  --font-display: "Righteous", sans-serif;  /* annoncer */
+  --font-text:    "Rubik", sans-serif;      /* lire */
+
+  /* --- Rôles ---------------------------------------------------- */
+  --text: var(--red);
+  --on-solid: var(--cream);
+  --line: 3px solid var(--red);
+  --ring: inset 0 0 0 3px var(--red), inset 0 0 0 5px var(--cream);  /* double filet */
+  --dots: radial-gradient(var(--red) 1.9px, transparent 2.3px) 0 0 / 8px 8px;
+  --r-page: 48px; --r-card: 22px; --r-sm: 14px; --pill: 999px;
+
+  /* --- Échelles ---------------------------------------------------- */
+  --fs-giant: 200px; --fs-display: 74px; --fs-h1: 50px; --fs-h2: 31px;
+  --fs-h3: 21px; --fs-body: 17px; --fs-small: 14.5px; --fs-label: 12.5px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --radius: 22px;
+}

@@ -1,0 +1,30 @@
+/* ============================================================
+   Planche 04 · Typo expérimentale — tokens
+   Un orange, un noir. La lettre fait l'image : largeurs variables.
+   Changer de marque = changer ce premier bloc.
+   ============================================================ */
+:root{
+  /* --- Bloc à personnaliser ------------------------------------ */
+  --paper:   #FF9D3C;  /* orange : le fond, partout */
+  --paper-2: #FFC285;  /* orange clair : champs, surfaces */
+  --ink:     #0A0A0A;  /* noir : texte, lettres, aplats */
+  --font-display: "Anybody", sans-serif;     /* largeur variable 50 à 150 */
+  --font-text:    "Newsreader", serif;        /* texte courant */
+  --font-mono:    "JetBrains Mono", monospace; /* [étiquettes] */
+
+  /* --- Rôles ---------------------------------------------------- */
+  --text: var(--ink);
+  --on-solid: var(--paper);
+  --rule: 2px solid var(--ink);
+  --rule-thin: 1px solid var(--ink);
+  --narrow: "wdth" 50, "wght" 900;
+  --wide:   "wdth" 150, "wght" 900;
+  --mid:    "wdth" 100, "wght" 800;
+
+  /* --- Échelles ---------------------------------------------------- */
+  --fs-giant: 300px; --fs-display: 84px; --fs-h1: 56px; --fs-h2: 34px;
+  --fs-h3: 22px; --fs-body: 18px; --fs-small: 15px; --fs-label: 12px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --radius: 0px;
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Design planches</title>
+<meta name="description" content="11 visual identities, each with every component, checked by code before use. Part of Harness Agentic Workflow.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root { --paper:#FFFFFF; --ink:#111111; --grey:#6B6B6B; --line:#D9D9D9; --red:#E1251B; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--paper); color:var(--ink); font-family:'Inter Tight',system-ui,sans-serif; line-height:1.45; }
+  .wrap { max-width:1180px; margin:0 auto; padding:56px 24px 72px; }
+  header { border-bottom:2px solid var(--ink); padding-bottom:28px; margin-bottom:28px; }
+  .kicker { font-family:'JetBrains Mono',monospace; font-size:13px; letter-spacing:.06em; text-transform:uppercase; color:var(--red); }
+  h1 { font-size:clamp(40px,6vw,72px); font-weight:800; letter-spacing:-.03em; line-height:1; margin:10px 0 16px; }
+  .lead { font-size:20px; max-width:760px; }
+  .rules { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:0; border-top:1px solid var(--line); margin:28px 0 8px; }
+  .rule { border-bottom:1px solid var(--line); padding:12px 12px 12px 0; font-size:15px; }
+  .rule b { font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--red); margin-right:8px; }
+  .applied { font-size:15px; color:var(--grey); margin-top:16px; }
+  .applied a { color:var(--ink); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:28px; margin-top:36px; }
+  .card { border-top:2px solid var(--ink); padding-top:12px; }
+  .card img { width:100%; height:auto; aspect-ratio:800/496; object-fit:cover; display:block; border:1px solid var(--line); margin:10px 0 12px; background:#f4f4f4; }
+  .num { font-family:'JetBrains Mono',monospace; font-size:13px; color:var(--grey); }
+  .card h2 { font-size:24px; font-weight:700; letter-spacing:-.01em; }
+  .card p { font-size:15px; color:#333; min-height:66px; }
+  .links { margin-top:10px; display:flex; gap:18px; font-size:15px; font-weight:600; }
+  .links a { color:var(--ink); text-decoration:none; border-bottom:2px solid var(--red); }
+  .tag { display:inline-block; font-family:'JetBrains Mono',monospace; font-size:12px; border:1px solid var(--ink); padding:1px 6px; margin-left:8px; vertical-align:middle; }
+  footer { margin-top:56px; border-top:1px solid var(--line); padding-top:16px; font-size:14px; color:var(--grey); }
+  footer a { color:var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">Harness Agentic Workflow · Studio</div>
+    <h1>Design planches</h1>
+    <p class="lead">Eleven visual identities. Each one carries every component our apps need (actions, inputs, statuses, cards, navigation, data) and one real screen of each app, rebuilt. Code checks every planche before a project may use it.</p>
+    <div class="rules">
+      <div class="rule"><b>D1</b>every rendered colour is a token</div>
+      <div class="rule"><b>D2</b>WCAG contrast, 4.5 (3 for large text)</div>
+      <div class="rule"><b>D3</b>forbidden inks never carry text</div>
+      <div class="rule"><b>D4</b>at most the allowed number of fonts</div>
+      <div class="rule"><b>D5</b>nothing overflows its parent</div>
+      <div class="rule"><b>D6</b>only the allowed radii</div>
+      <div class="rule"><b>D7</b>no centred text where the style forbids it</div>
+      <div class="rule"><b>self-test</b>each check catches its known fault</div>
+    </div>
+    <p class="applied">Already applied: 05 Naïf to the <a href="https://octet2bis.github.io/Aevum/">Aevum live demo</a> · 06 Signalétique to <a href="https://github.com/Octet2Bis/MailMerger">MailMerger</a> · 02 Bauhaus to the job-pipeline cockpit.</p>
+  </header>
+  <main class="grid" id="grid"></main>
+  <footer>Source and checks: <a href="https://github.com/Octet2Bis/Agentic-Workflow/tree/main/design/planches">design/planches</a> (<code>node check.mjs &lt;planche&gt;</code>, no model call). All names and data on the screens are invented. By Antoine Lecerf.</footer>
+</div>
+<script>
+const P = [
+  ['01','riso','Riso','Three inks (blue, fluo pink, yellow) on natural paper, overprints, grain, offset registration, no frames.'],
+  ['02','bauhaus','Bauhaus','Red, blue, yellow and black on cream, Jost in lowercase, 3 px black rules, no radius; a status reads by its shape.','cockpit'],
+  ['03','suisse','Suisse éditorial','White, black, grey and one red, Inter Tight, visible 12-column grid, thin rules, everything left-aligned.'],
+  ['04','typo','Typo expérimentale','Orange and black, Anybody stretched from width 50 to 150 in one word, serif text, [bracketed] labels, line drawing.'],
+  ['05','naif','Naïf','Cream, felt-pen black and five bright colours, hand-drawn edges, Gluten, Mali and Caveat, small doodles.','Aevum'],
+  ['06','signal','Signalétique','Platform grey, panels framed in 3 px, green to go, red-orange for now, one typeface, clock and departure board.','MailMerger'],
+  ['07','widgets','Widgets','Graphite background, rounded black tiles (34 = 24 + 10), bright panels, very large figures, Geist.'],
+  ['08','retro','Rétro','Brick-red sign on cream, double-rule pills, Yellowtail script, scrolling yellow banner, dot-screen shadows.'],
+  ['09','opart','Op art','Blue, red and yellow multiplied on off-white, circles and their echoes, very wide Archivo, red kept for shapes.'],
+  ['10','iso','Isométrique','Volume blocks with solid black shadows (4, 8, 14 px), Anton capitals on the faces, six bright colours.'],
+  ['11','bichromie','Bichromie','Two inks (deep green on salmon pink), tints as dot screens, line landscape, vertical labels, Outfit only.'],
+];
+document.getElementById('grid').innerHTML = P.map(([n,id,name,desc,app]) => `
+  <article class="card">
+    <span class="num">${n}</span>${app ? `<span class="tag">${app}</span>` : ''}
+    <img src="thumbs/${id}.jpg" alt="Planche ${name}" loading="lazy" width="800" height="496">
+    <h2>${name}</h2>
+    <p>${desc}</p>
+    <div class="links"><a href="${id}/planche.html">Planche</a><a href="${id}/refonte.html">Apps rebuilt</a></div>
+  </article>`).join('');
+</script>
+</body>
+</html>

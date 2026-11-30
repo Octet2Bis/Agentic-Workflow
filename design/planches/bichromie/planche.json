@@ -1,0 +1,27 @@
+{
+  "id": "bichromie",
+  "numero": "11",
+  "nom": "Bichromie",
+  "fonts": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap",
+  "pied": "Harness Studio · planche bichromie · test du 24/11",
+  "claims": {
+    "02": {"h2": "Agir, c'est remplir de vert.", "p": "Pilule verte pour agir, contour pour le reste. Le go est la pilule verte cerclée deux fois : c'est le seul qui fait partir quelque chose."},
+    "03": {"h2": "Plein : à toi. Contour : fait.", "p": "Avec deux encres, le statut se lit à la forme : plein, contour ou pointillé barré. Le mot est toujours écrit."},
+    "04": {"h2": "Un bloc, un filet de 2\u00a0px.", "p": "Angles droits, filet vert, trame sur le bord pour l'ombre. La carte pleine est celle qui attend ton go."},
+    "05": {"h2": "Les chiffres en grand, les nuances en points.", "p": "Les graphiques mêlent plein, contour et trames : on lit les séries sans troisième couleur."}
+  },
+  "refonte": {
+    "label": "Harness Studio · Planche 11 · Bichromie · Refonte",
+    "titre": "Les mêmes composants, en deux encres.",
+    "lead": "Même balisage que les autres planches : seuls <span class=\"mono\">tokens.css</span> et <span class=\"mono\">planche.css</span> changent. Les données sont fictives.",
+    "avant_aevum": "Avant : noir, orange et néon. Après : rose et vert, l'agave en trames de points.",
+    "avant_cockpit": "Avant : crème et serif. Après : filets verts, la carte du go pleine.",
+    "avant_mm": "Avant : beige, serif et pastilles rouges. Après : tableau au trait, statuts plein, contour ou barré.",
+    "pied": "Harness Studio · refonte bichromie · test du 24/11"
+  },
+  "controles": {
+    "modele": "palette", "couleurs_max": 3, "bordures": true, "polices_max": 1,
+    "texte_interdit": [],
+    "rayons": ["0px", "50%", "999px"], "rayons_exempt": [".phone", ".scr"]
+  }
+}

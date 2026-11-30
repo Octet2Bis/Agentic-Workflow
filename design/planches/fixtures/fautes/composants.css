@@ -1,0 +1,2 @@
+/* Faute T2 : couleur en dur. Faute T3 : bordure de contour. */
+.carte{background:#ffffff;border:1px solid var(--a-100)}

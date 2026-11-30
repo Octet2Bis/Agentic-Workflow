@@ -1,0 +1,29 @@
+/* ============================================================
+   Planche 06 · Signalétique — tokens
+   Gris de quai, panneaux noirs, un vert pour passer, un rouge-orange pour « maintenant ».
+   Changer de marque = changer ce premier bloc.
+   ============================================================ */
+:root{
+  /* --- Bloc à personnaliser ------------------------------------ */
+  --paper:   #E4E4DE;  /* gris de quai : le fond */
+  --paper-2: #F4F4F0;  /* blanc de panneau */
+  --ink:     #262626;  /* noir de panneau : filets, tableaux */
+  --green:   #00B852;  /* vert : c'est bon, passe */
+  --signal:  #FF4D00;  /* rouge-orange : ici, maintenant */
+  --font-display: "Hanken Grotesk", sans-serif;
+  --font-text:    "Hanken Grotesk", sans-serif;
+  --font-mono:    "Hanken Grotesk", sans-serif;  /* une seule police, chiffres tabulaires */
+
+  /* --- Rôles ---------------------------------------------------- */
+  --text: var(--ink);
+  --on-solid: var(--paper-2);
+  --frame: 3px solid var(--ink);
+  --frame-thin: 2px solid var(--ink);
+
+  /* --- Échelles ---------------------------------------------------- */
+  --fs-giant: 190px; --fs-display: 76px; --fs-h1: 50px; --fs-h2: 31px;
+  --fs-h3: 21px; --fs-body: 17px; --fs-small: 14.5px; --fs-label: 13px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --radius: 0px;
+}

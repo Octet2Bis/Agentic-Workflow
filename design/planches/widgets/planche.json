@@ -1,0 +1,27 @@
+{
+  "id": "widgets",
+  "numero": "07",
+  "nom": "Widgets",
+  "fonts": "https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap",
+  "pied": "Harness Studio · planche widgets · test du 24/11",
+  "claims": {
+    "02": {"h2": "On agit en bleu, on envoie en vert.", "p": "Tous les boutons sont des pilules. Le vert est réservé au geste qui fait partir quelque chose ; le refus est rouge, en texte noir."},
+    "03": {"h2": "Un statut est une pilule de couleur.", "p": "Vert : c'est bon. Orange : à toi. Rouge barré : écarté. Le mot reste toujours écrit, en noir sur la couleur."},
+    "04": {"h2": "Chaque bloc est une tuile.", "p": "Noire, arrondie à 34 px, avec ses panneaux à 24 px et 10 px de marge. Le jaune met en avant ce qui attend ton geste."},
+    "05": {"h2": "Les chiffres sont les titres des tuiles.", "p": "Très grands, serrés, en haut à gauche. Les graphiques reprennent les panneaux : ciel, orange, rouge, jaune."}
+  },
+  "refonte": {
+    "label": "Harness Studio · Planche 07 · Widgets · Refonte",
+    "titre": "Les mêmes composants, rangés en tuiles.",
+    "lead": "Même balisage que les autres planches : seuls <span class=\"mono\">tokens.css</span> et <span class=\"mono\">planche.css</span> changent. Les données sont fictives.",
+    "avant_aevum": "Avant : noir, orange et néon. Après : tuiles noires, la série en très grand sur l'orange.",
+    "avant_cockpit": "Avant : crème et serif. Après : panneaux en tuiles, le go en pilule verte.",
+    "avant_mm": "Avant : beige, serif et pastilles rouges. Après : tableau dans une tuile, statuts en pilules.",
+    "pied": "Harness Studio · refonte widgets · test du 24/11"
+  },
+  "controles": {
+    "modele": "palette", "couleurs_max": 10, "bordures": true, "polices_max": 2,
+    "texte_interdit": [],
+    "rayons": ["0px", "10px", "14px", "18px", "24px", "34px", "50%", "999px"], "rayons_exempt": [".phone", ".scr"]
+  }
+}

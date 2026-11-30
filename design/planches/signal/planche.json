@@ -1,0 +1,27 @@
+{
+  "id": "signal",
+  "numero": "06",
+  "nom": "Signalétique",
+  "fonts": "https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700;800&display=swap",
+  "pied": "Harness Studio · planche signalétique · test du 24/11",
+  "claims": {
+    "02": {"h2": "Le vert fait passer, le noir propose.", "p": "Les actions sont des panneaux cernés. Le seul bouton vert est celui qui fait partir quelque chose ; le refus reste blanc."},
+    "03": {"h2": "Un statut s'affiche comme un quai.", "p": "Vert : c'est bon. Rouge-orange : à toi, maintenant. Blanc barré : écarté. Le mot est toujours écrit en noir."},
+    "04": {"h2": "Chaque information a son panneau.", "p": "Filet noir de 3 px, aucun arrondi. Le panneau noir annonce ce qui arrive ; le rouge-orange appelle ton geste."},
+    "05": {"h2": "Les chiffres s'alignent comme des horaires.", "p": "Chiffres tabulaires, colonnes fixes, en-têtes noirs. Le jour et la valeur à retenir passent en rouge-orange."}
+  },
+  "refonte": {
+    "label": "Harness Studio · Planche 06 · Signalétique · Refonte",
+    "titre": "Les mêmes composants, lus comme un quai.",
+    "lead": "Même balisage que les autres planches : seuls <span class=\"mono\">tokens.css</span> et <span class=\"mono\">planche.css</span> changent. Les données sont fictives.",
+    "avant_aevum": "Avant : noir, orange et néon. Après : panneaux cernés, la série en tableau des départs.",
+    "avant_cockpit": "Avant : crème et serif. Après : un panneau par information, le go en vert.",
+    "avant_mm": "Avant : beige, serif et pastilles rouges. Après : en-tête noir, statuts en panneaux.",
+    "pied": "Harness Studio · refonte signalétique · test du 24/11"
+  },
+  "controles": {
+    "modele": "palette", "couleurs_max": 5, "bordures": true, "polices_max": 1,
+    "texte_interdit": ["signal"],
+    "rayons": ["0px", "50%"], "rayons_exempt": [".phone", ".scr"]
+  }
+}

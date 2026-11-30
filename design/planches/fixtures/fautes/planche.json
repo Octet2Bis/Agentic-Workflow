@@ -1,0 +1,2 @@
+{ "controles": { "modele": "riso", "bordures": false, "polices_max": 3,
+  "texte_interdit": ["b-100", "b-60", "b-30", "b-15", "over-bc"], "rayons": ["0px", "50%"], "texte_centre": false } }

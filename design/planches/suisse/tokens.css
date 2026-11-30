@@ -1,0 +1,32 @@
+/* ============================================================
+   Planche 03 · Suisse éditorial — tokens
+   Noir, blanc, deux gris et un seul rouge. Une grille de 12 colonnes.
+   Changer de marque = changer ce premier bloc.
+   ============================================================ */
+:root{
+  /* --- Bloc à personnaliser ------------------------------------ */
+  --paper:   #FFFFFF;  /* blanc */
+  --paper-2: #EFEEEA;  /* gris très clair : colonnes, surfaces */
+  --ink:     #0F0F0F;  /* noir : texte, filets */
+  --grey:    #5E5E5E;  /* gris : texte secondaire */
+  --red:     #E2231A;  /* rouge : une seule chose par écran */
+  --hair:    #C9C8C3;  /* filets fins entre les lignes */
+  --font-display: "Inter Tight", sans-serif;
+  --font-text:    "Inter Tight", sans-serif;
+  --font-mono:    "IBM Plex Mono", monospace;
+
+  /* --- Rôles ---------------------------------------------------- */
+  --text: var(--ink);
+  --on-solid: var(--paper);
+  --rule: 1px solid var(--ink);
+  --rule-2: 2px solid var(--ink);
+  --rule-hair: 1px solid var(--hair);
+  --col: calc((100% - 11 * 24px) / 12);   /* une colonne de la grille */
+
+  /* --- Échelles (quarte : ×1,333) --------------------------------- */
+  --fs-giant: 230px; --fs-display: 76px; --fs-h1: 48px; --fs-h2: 30px;
+  --fs-h3: 21px; --fs-body: 17px; --fs-small: 14.5px; --fs-label: 12px;
+  --sp-1: 4px; --sp-2: 8px; --sp-3: 12px; --sp-4: 16px; --sp-5: 24px;
+  --sp-6: 32px; --sp-7: 48px; --sp-8: 64px;
+  --radius: 0px;
+}

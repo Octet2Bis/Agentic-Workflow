@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planche Bauhaus</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="../commun/mise-en-page.css">
+<link rel="stylesheet" href="planche.css">
+</head>
+<body class="planche-bauhaus">
+<div class="sheet">
+<div class="page">
+
+<header class="hero">
+  <div>
+    <p class="label">Harness Studio · Planche 02 · Test</p>
+    <h1 class="giant" style="margin-top:var(--sp-5)">bauhaus</h1>
+    <p class="lead">Trois primaires, trois formes, des angles droits. Une base commune pour refaire <mark>Aevum</mark>, <mark>MailMerger</mark> et le <mark>cockpit</mark>.</p>
+  </div>
+  <div class="compo" aria-label="Composition : cercle rouge, carré bleu, triangle jaune">
+    <svg viewBox="0 0 520 440">
+      <rect x="250" y="40" width="230" height="230" class="f-blue"/>
+      <circle cx="210" cy="200" r="150" class="f-red"/>
+      <polygon points="300,420 500,420 400,230" class="f-yellow" />
+      <rect x="20" y="380" width="300" height="22" class="f-ink"/>
+      <rect x="455" y="20" width="22" height="260" class="f-ink"/>
+      <circle cx="420" cy="90" r="26" class="f-paper"/>
+    </svg>
+  </div>
+</header>
+
+<!-- 01 FONDATIONS -->
+<section class="sec">
+  <div class="side"><div class="num" aria-hidden="true">01</div><h2>trois primaires, le noir et le crème.</h2><p class="small">Six couleurs en tout. Le contrôle refuse toute autre valeur et tout petit texte jaune.</p></div>
+  <div class="grid4" style="grid-template-columns:1.2fr 1fr 1.1fr .9fr">
+    <div class="cell">
+      <span class="label">Couleurs</span>
+      <div class="pal">
+        <div class="sq bg-red"><span class="t">rouge · #C22318</span></div>
+        <div class="sq bg-yellow"><span class="t">jaune · #F3C014</span></div>
+        <div class="sq bg-blue"><span class="t">bleu · #1D4C9C</span></div>
+        <div class="sq bg-ink"><span class="t">noir · #141414</span></div>
+        <div class="sq bg-paper"><span class="t">crème · #F1EBDC</span></div>
+        <div class="sq bg-paper2"><span class="t">crème foncé · #E2D9C4</span></div>
+      </div>
+    </div>
+    <div class="cell">
+      <span class="label">Typographie</span>
+      <p class="display" style="font-size:64px">jost</p>
+      <p class="mono small">Jost, géométrique · titres en minuscules</p>
+      <p class="h2">un titre affirme quelque chose.</p>
+      <p>Jost aussi pour le texte courant, 17 px, 62 caractères par ligne au plus.</p>
+      <p class="label">DM Mono · étiquettes, chiffres, code</p>
+    </div>
+    <div class="cell">
+      <span class="label">Règles de la planche</span>
+      <ol class="rules">
+        <li>Trois primaires, le noir et le crème. Rien d'autre.</li>
+        <li>Trois formes : cercle, carré, triangle. Chaque élément en est une.</li>
+        <li>Angles droits ou cercles parfaits, aucun arrondi entre les deux.</li>
+        <li>Un statut se lit par sa forme ; la couleur ne fait que la doubler.</li>
+        <li>Titres en minuscules, comme l'alphabet universel de Herbert Bayer.</li>
+        <li>Le noir structure : filets de 3 px et barres épaisses.</li>
+        <li>Le jaune ne porte jamais de texte : il porte du noir.</li>
+      </ol>
+    </div>
+    <div class="cell">
+      <span class="label">Formes et sens</span>
+      <div class="shapes">
+        <div><i class="sh sh-circle"></i><span class="small"><b>cercle</b> · c'est bon</span></div>
+        <div><i class="sh sh-tri"></i><span class="small"><b>triangle</b> · à vérifier</span></div>
+        <div><i class="sh sh-square"></i><span class="small"><b>carré</b> · refusé</span></div>
+      </div>
+      <div class="tex halftone-a"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 ACTIONS + SAISIE -->
+<section class="sec">
+  <div class="side"><div class="num" aria-hidden="true">02</div><h2>on agit en bleu, on envoie en rouge.</h2><p class="small">Le noir sert aux actions neutres. Le rouge est réservé au geste qui fait partir quelque chose ou qui l'arrête.</p></div>
+  <div class="grid2">
+    <div class="cell">
+      <span class="label">Boutons</span>
+      <div class="row">
+        <a class="btn btn--primary">Ouvrir l'annonce ↗</a>
+        <a class="btn btn--go">Go : envoyer la candidature</a>
+      </div>
+      <div class="row">
+        <a class="btn btn--secondary">Importer un CSV</a>
+        <a class="btn btn--danger"><span class="x">✕</span> Refuser, rien ne part</a>
+        <a class="btn btn--ghost">Relire la lettre</a>
+      </div>
+      <div class="row">
+        <a class="btn btn--primary is-hover">Survol</a>
+        <a class="btn btn--primary"><span class="spinner"></span> Contrôle en cours</a>
+        <a class="btn is-disabled" aria-disabled="true">Désactivé</a>
+        <a class="btn btn--primary btn--sm">Petit</a>
+      </div>
+      <div class="row">
+        <span class="btn-icon" aria-label="Lire">▶</span>
+        <span class="btn-icon btn-icon--soft" aria-label="Fermer">✕</span>
+        <a class="link">le CV en PDF ↗</a>
+      </div>
+      <span class="label" style="margin-top:var(--sp-4)">Molettes et curseur</span>
+      <div class="row" style="gap:var(--sp-6)">
+        <div class="knob"><div class="dial" style="--r:40deg"></div><span class="label">Vitesse</span></div>
+        <div class="knob"><div class="dial" style="--r:150deg"></div><span class="label">Rythme</span></div>
+        <div class="knob"><div class="dial" style="--r:250deg"></div><span class="label">Volume</span></div>
+        <div style="flex:1;display:grid;gap:6px;min-width:220px">
+          <div class="slider"><div class="track"></div><div class="fill" style="width:38%"></div><div class="thumb" style="left:38%"></div></div>
+          <div class="row mono small" style="justify-content:space-between"><span>00:08</span><span>15:00</span></div>
+        </div>
+      </div>
+      <span class="label" style="margin-top:var(--sp-4)">Variables à insérer</span>
+      <div class="row"><span class="chip chip--add">Prénom</span><span class="chip chip--add">Entreprise</span><span class="chip chip--add">Rôle</span><span class="chip">{{first_name}}</span></div>
+    </div>
+    <div class="cell">
+      <span class="label">Champs</span>
+      <div class="grid2" style="gap:var(--sp-4)">
+        <label class="field"><span class="label">Objet de l'e-mail</span><input class="input" value="Claire, une question sur le RevOps"></label>
+        <label class="field"><span class="label">En cours de saisie</span><input class="input is-focus" value="Lumen Analytics|"></label>
+        <label class="field"><span class="label">Adresse</span><input class="input is-error" value="marc.leroy@"><span class="help help--error">✕ Syntaxe invalide : il manque le domaine.</span></label>
+        <label class="field"><span class="label">Plateforme</span><div class="select"><input class="input" value="Lever (site employeur)"></div></label>
+      </div>
+      <div class="search"><input class="input" placeholder="Filtrer : entreprise, poste, lieu…"></div>
+      <textarea class="input" placeholder="Raison du refus (facultatif, notée sur l'offre)"></textarea>
+      <div class="row">
+        <span class="check"><span class="box on">✓</span> masquer les écartées</span>
+        <span class="check"><span class="box"></span> Compléter avec Hunter</span>
+        <span class="row" style="gap:10px"><span class="switch on"></span><span class="small">Simulation</span></span>
+      </div>
+      <div class="row">
+        <div class="seg"><button class="on">À traiter</button><button>En tri</button><button>Toutes</button></div>
+        <div class="seg"><button>7 j</button><button class="on">14 j</button><button>30 j</button><button>Tout</button></div>
+      </div>
+      <div class="dropzone"><div class="halftone-b" style="position:absolute;inset:0;border-radius:var(--radius);opacity:.35"></div><span class="h3">Dépose ton CSV ici</span><span class="small">ou clique pour choisir un fichier · 6 colonnes attendues</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 STATUTS + NAVIGATION -->
+<section class="sec">
+  <div class="side"><div class="num" aria-hidden="true">03</div><h2>un statut se lit par sa forme.</h2><p class="small">Cercle bleu : c'est bon. Triangle jaune : à vérifier. Carré rouge : refusé. La couleur ne fait que doubler la forme.</p></div>
+  <div class="grid2">
+    <div class="cell">
+      <span class="label">Pastilles</span>
+      <div class="row"><span class="badge badge--ok">validée</span><span class="badge badge--ok">tri : retenue</span><span class="badge badge--wait">à vérifier</span><span class="badge badge--no">écartée</span><span class="badge badge--no">jetable</span><span class="badge badge--info">Remote · Europe</span><span class="badge badge--solid">nouveau</span></div>
+      <div class="row"><span class="dot dot--ok">vérifiée</span><span class="dot dot--wait">ton go est attendu</span><span class="dot dot--no">domaine sans MX</span></div>
+      <span class="label" style="margin-top:var(--sp-3)">Scores et progression</span>
+      <div class="row" style="gap:var(--sp-6);align-items:center">
+        <div class="gauge" style="--v:54"><div><span class="n">54</span><span class="d">/100</span></div></div>
+        <div class="ring">3</div>
+        <div style="flex:1;display:grid;gap:12px;min-width:200px">
+          <div class="row" style="justify-content:space-between"><span class="small">Quota du jour</span><span class="mono small">12 / 28</span></div>
+          <div class="bar"><i style="--w:43%"></i></div>
+          <div class="row" style="justify-content:space-between"><span class="small">Pépites</span><span class="mono small">4 / 50</span></div>
+          <div class="bar bar--c"><i style="--w:8%"></i></div>
+        </div>
+      </div>
+      <span class="label" style="margin-top:var(--sp-3)">Étapes d'un run</span>
+      <div class="stepper" style="--n:5;--p:50%">
+        <div class="s done"><i></i>Ordre reçu</div>
+        <div class="s done"><i></i>CV, lettre, formulaire</div>
+        <div class="s now"><i></i>Ton go</div>
+        <div class="s"><i></i>Envoi</div>
+        <div class="s"><i></i>Envoyée</div>
+      </div>
+    </div>
+    <div class="cell">
+      <span class="label">Barre du haut et onglets</span>
+      <div class="topbar"><span class="brand">Cockpit</span><span class="dot dot--ok">tableau du PC</span><span class="grow"></span><span class="dot dot--wait">ton go attendu</span><a class="btn btn--primary btn--sm">Rafraîchir</a></div>
+      <div class="tabs"><a class="on">Offres</a><a>Sélectionnées</a><a>Entreprises full remote</a><a>Signaux</a></div>
+      <div class="grid2" style="gap:var(--sp-5);margin-top:var(--sp-3)">
+        <div class="cell">
+          <span class="label">Parcours latéral</span>
+          <div class="steps-v">
+            <div class="s"><b>1</b><span>Contacts<small>Import et vérification</small></span><span class="mono small">6</span></div>
+            <div class="s on"><b>2</b><span>Message<small>Spintax et variables</small></span><span class="mono small"></span></div>
+            <div class="s"><b>3</b><span>Anti-spam<small>DNS, contenu, liens</small></span><span class="mono small">75</span></div>
+            <div class="s"><b>4</b><span>Envoi<small>Cadence et quota</small></span><span class="mono small">0/28</span></div>
+          </div>
+        </div>
+        <div class="cell">
+          <span class="label">Fil, pages, barre mobile</span>
+          <div class="crumb"><span>Campagnes</span><span>Démo</span><span>Contacts</span></div>
+          <div class="pager"><a>‹</a><a class="on">1</a><a>2</a><a>3</a><a>›</a></div>
+          <div class="tabbar" style="margin-top:var(--sp-3)"><a class="on"><i></i>Agave</a><a><i></i>Sas</a><a><i></i>Coffre</a><a><i></i>Profil</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 CONTENEURS -->
+<section class="sec">
+  <div class="side"><div class="num" aria-hidden="true">04</div><h2>chaque surface est un carré cerné de noir.</h2><p class="small">Un filet de 3 px, aucun arrondi. La surface jaune signale l'endroit où l'on attend ton geste.</p></div>
+  <div class="grid3">
+    <div class="cell">
+      <span class="label">Cartes</span>
+      <div class="card card--select"><p class="h3">Tidewater</p><p>Marketing Automation Lead</p><p class="small" style="margin:6px 0 10px">Remote · Europe · Lever · publiée il y a 4 j</p><div class="row" style="gap:8px"><span class="badge badge--wait">ton go</span><span class="badge badge--ok">tri : retenue</span></div></div>
+      <div class="card card--c"><p class="h3">Lumen Analytics</p><p>RevOps Manager (full remote, EU)</p><p class="small" style="margin-top:6px">Remote · Europe · LinkedIn · publiée hier</p></div>
+      <div class="tile"><div class="head"><span class="label">Sas 01</span><span>↘</span></div><div class="body"><p class="h3">Vidéo → article</p><p class="small">Cette vidéo touche à sa fin. Découvre l'article pour aller plus loin.</p></div></div>
+    </div>
+    <div class="cell">
+      <span class="label">Messages</span>
+      <div class="callout callout--info"><span class="ic">i</span><div><b>Run en pause.</b> <span class="small">2/3 étapes, démarré à 08:25.</span></div></div>
+      <div class="callout callout--ok"><span class="ic">✓</span><div><b>Tri : retenue.</b> <span class="small">Annonce vérifiée par le code et relue par un juge.</span></div></div>
+      <div class="callout callout--warn"><span class="ic">!</span><div><b>Ajoute une phrase d'opposition.</b><br><span class="small">«&nbsp;Si ce n'est pas pour vous, répondez stop.&nbsp;»</span></div></div>
+      <div class="callout callout--error"><span class="ic">✕</span><div><b>6 adresses refusées.</b> <span class="small">Jetables ou syntaxe cassée.</span></div></div>
+      <div class="banner"><p class="label">À toi (1)</p><p class="h3" style="margin-top:4px">Go attendu : Tidewater</p><p class="small">Le formulaire est prérempli et contrôlé. Relis le CV, puis donne ton go.</p></div>
+      <div class="toast"><span>✓ Candidature mise en file.</span><a class="btn">Annuler</a></div>
+    </div>
+    <div class="cell">
+      <span class="label">Modale, citation, vide, journal</span>
+      <div class="modal-scrim halftone-a"><div class="modal"><p class="h3">Envoyer à Tidewater ?</p><p class="small">Le formulaire part tel quel. Tu pourras suivre l'envoi dans le journal.</p><div class="row"><a class="btn btn--go btn--sm">Go, j'envoie</a><a class="btn btn--ghost btn--sm">Pas maintenant</a></div></div></div>
+      <div class="quote"><span class="label">Posture · hier</span><p>« Carapace brisée ! Ton squelette est redevenu celui d'un bipède noble. »</p><span class="small mono">Le détecteur de crevette AR · story</span></div>
+      <div class="empty"><div class="blob"></div><p class="h3">Aucune offre pour l'instant</p><p class="small">La relève reprend dans 12 min.</p></div>
+      <div class="console">// 08:25 ordre reçu<br>// 08:31 CV vérifié (3 essais)<br><span class="ok">// 08:33 en attente de ton go</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 DONNÉES -->
+<section class="sec">
+  <div class="side"><div class="num" aria-hidden="true">05</div><h2>les chiffres se composent en formes pleines.</h2><p class="small">Barres, pétales et jours de la semaine reprennent les trois primaires, cernés de noir comme sur une affiche.</p></div>
+  <div class="grid2" style="grid-template-columns:1.35fr 1fr">
+    <div class="cell">
+      <span class="label">Tableau</span>
+      <table class="table">
+        <thead><tr><th>Nom</th><th>Entreprise et rôle</th><th>E-mail</th><th>Vérification</th></tr></thead>
+        <tbody>
+          <tr><td><span class="who"><span class="avatar">CM</span>Claire M.</span></td><td>Lumen Analytics · Head of RevOps</td><td class="mono">claire.m@example.org</td><td><span class="badge badge--ok">vérifiée</span></td></tr>
+          <tr><td><span class="who"><span class="avatar avatar--b">TB</span>Tom B.</span></td><td>Nordwind SaaS · VP Sales</td><td class="mono">tom.b@example.com</td><td><span class="badge badge--wait">à prouver</span></td></tr>
+          <tr><td><span class="who"><span class="avatar avatar--a">LD</span>Léa D.</span></td><td>Orbit HR · CMO</td><td class="mono">lea.d@exemple.example</td><td><span class="badge badge--no">jetable</span></td></tr>
+        </tbody>
+      </table>
+      <div class="grid3" style="margin-top:var(--sp-4)">
+        <div class="stat"><div class="n">4/50</div><div class="l">pépites débloquées</div></div>
+        <div class="stat"><div class="n">100 %</div><div class="l">justifié scientifiquement</div></div>
+        <dl class="kv"><dt>Délai</dt><dd>7 à 15 min</dd><dt>Horaires</dt><dd>8 h 30 à 18 h 30</dd><dt>Quota</dt><dd class="mono">28 / jour</dd></dl>
+      </div>
+    </div>
+    <div class="cell">
+      <span class="label">Graphiques</span>
+      <div class="grid2" style="gap:var(--sp-5);align-items:end">
+        <svg class="petals" viewBox="0 0 300 300" aria-label="Agave : posture 58, écran 72, sommeil 65, souffle 80, activité 40">
+          <g transform="translate(150,280)">
+            <ellipse class="p s3" rx="26" ry="85" transform="rotate(-62) translate(0,-85)"/>
+            <ellipse class="p s2" rx="26" ry="110" transform="rotate(-30) translate(0,-110)"/>
+            <ellipse class="p s1" rx="26" ry="130" transform="rotate(0) translate(0,-130)"/>
+            <ellipse class="p s3" rx="26" ry="118" transform="rotate(30) translate(0,-118)"/>
+            <ellipse class="p s2" rx="26" ry="70" transform="rotate(62) translate(0,-70)"/>
+          </g>
+        </svg>
+        <div class="cell">
+          <div class="week"><i class="done">L</i><i class="done">M</i><i class="done">M</i><i class="today">J</i><i>V</i><i>S</i><i>D</i></div>
+          <div class="bars" style="margin-top:34px"><i style="--h:58%" data-v="58"></i><i style="--h:72%" data-v="72"></i><i style="--h:65%" data-v="65"></i><i style="--h:80%" data-v="80"></i><i style="--h:40%" data-v="40"></i></div>
+          <div class="bars-l"><span>pos.</span><span>écran</span><span>som.</span><span>souf.</span><span>act.</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot"><span class="label">Harness Studio · planche bauhaus · test du 24/11</span><span class="label">tokens.css · planche.css · check.mjs</span></footer>
+</div>
+</div>
+</body>
+</html>
