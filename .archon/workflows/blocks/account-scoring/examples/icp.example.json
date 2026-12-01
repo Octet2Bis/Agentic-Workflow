@@ -1,0 +1,16 @@
+{
+  "criteria": [
+    { "id": "b2b", "label": "Sells B2B", "question": "Does the company sell to businesses?", "weight": 40, "eliminatory": true },
+    { "id": "size", "label": "20 to 500 employees", "question": "Is headcount between 20 and 500?", "weight": 30 },
+    { "id": "crm", "label": "Uses a CRM", "question": "Is a CRM in use?", "weight": 15 },
+    { "id": "hiring", "label": "Sales team growing", "question": "Is the company hiring in sales?", "weight": 15 }
+  ],
+  "tiers": { "A": 70, "B": 40 },
+  "min_coverage": 0.5,
+  "routing": [
+    { "when": { "tier": "A", "country": "FR" }, "queue": "AE France" },
+    { "when": { "tier": "A" }, "queue": "AE Europe" },
+    { "when": { "tier": "out" }, "queue": "none" }
+  ],
+  "default_queue": "nurture"
+}

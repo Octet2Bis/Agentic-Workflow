@@ -1,0 +1,25 @@
+# Contrat d'issue : tout est stubbé, verdict compris ; la simulation lit `outcome: ok`.
+# sans-attendu: fixture de contrat — `verdict` est stubbé ; Archon valide le stub contre output_format et en dérive l'issue (« Authored outcome »).
+audit:
+  summary: "stub: done"
+  records: 1
+  findings: 0
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "hygiene.json" }
+check:
+  ok: true
+  problems: []
+  summary: "stub: done"
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "hygiene.json" }
+  tries: 1
+verdict:
+  ok: true
+  status: verified
+  summary: "stub: done. Every finding re-checked against the export."
+  problems: []
+  findings: []
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "hygiene.json" }
+fixture:
+  expect: completed
+  reached: [verdict]
+  inputs:
+    export: "examples/crm-export.example.csv"

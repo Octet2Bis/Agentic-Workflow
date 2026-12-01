@@ -1,0 +1,25 @@
+# Issue « rejected » : les citations existent bien dans les fiches, mais le juge voit qu'une
+# d'elles ne répond pas à la question posée ; ok: false, le classement n'est pas à utiliser tel quel.
+# attendu: ok=false status=rejected
+work:
+  summary: "stub: 3 accounts read"
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "scoring.json" }
+check:
+  ok: true
+  problems: []
+  summary: "stub: 3 accounts read"
+  ranking: "| Account | Tier | Score | Coverage | Queue | Unknown |\n|---|---|---|---|---|---|\n| Alpha Analytics (fictive) (`ACC-1`) | A | 100 | 100 % | AE France | — |\n"
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "scoring.json" }
+  tries: 1
+judge:
+  approved: false
+  reason: "stub: one headcount answer quotes an office location"
+  findings:
+    - { severity: blocking, text: "stub: ACC-1 / size quotes the Lyon office, not a headcount; the source gives 120 employees elsewhere" }
+fixture:
+  expect: completed
+  reached: [judge, verdict]
+  inputs:
+    accounts: "examples/accounts.example.json"
+    icp: "examples/icp.example.json"
+exec-code: true

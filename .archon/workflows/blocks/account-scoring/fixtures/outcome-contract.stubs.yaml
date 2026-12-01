@@ -1,0 +1,30 @@
+# Contrat d'issue : verdict stubbé lui aussi, la simulation lit l'issue autorisée.
+# sans-attendu: fixture de contrat — `verdict` est stubbé ; Archon valide le stub contre output_format et en dérive l'issue (« Authored outcome »).
+work:
+  summary: "stub: done"
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "scoring.json" }
+check:
+  ok: true
+  problems: []
+  summary: "stub: done"
+  ranking: ""
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "scoring.json" }
+  tries: 1
+judge:
+  approved: true
+  reason: "stub: approved"
+  findings: []
+verdict:
+  ok: true
+  status: verified
+  summary: "stub: done. Judge: stub: approved"
+  problems: []
+  ranking: ""
+  findings: []
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "scoring.json" }
+fixture:
+  expect: completed
+  reached: [verdict]
+  inputs:
+    accounts: "examples/accounts.example.json"
+    icp: "examples/icp.example.json"

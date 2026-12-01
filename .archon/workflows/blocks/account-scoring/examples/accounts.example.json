@@ -1,0 +1,5 @@
+[
+  { "id": "ACC-1", "name": "Alpha Analytics (fictive)", "country": "FR", "segment": "mid-market", "source": "B2B SaaS for retail analytics. 120 employees, offices in Lyon. Uses HubSpot as its CRM. Hiring two SDRs this quarter." },
+  { "id": "ACC-2", "name": "Bêta Foods (fictive)", "country": "DE", "segment": "enterprise", "source": "Consumer food brand sold in supermarkets. 2 400 employees. No public information on its sales tools." },
+  { "id": "ACC-3", "name": "Gamma Ops (fictive)", "country": "FR", "segment": "smb", "source": "Workflow software for logistics teams, sold B2B by subscription. 35 employees." }
+]

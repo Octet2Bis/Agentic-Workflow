@@ -21,6 +21,21 @@
   ],
   "blocks": [
     {
+      "id": "account-scoring",
+      "purpose": "Bloc « account-scoring » : classe une liste de comptes contre un ICP pondéré et dit à quelle file chacun va. Un agent lit la fiche publique de chaque compte et répond à chaque critère de l'ICP par met / not_met / unknown, avec la phrase de la fiche qui le montre ; il ne donne aucune note. Un script vérifie que chaque phrase est mot pour mot dans la fiche de ce compte (pas d'un autre), que chaque compte et chaque critère ont une seule réponse, qu'un « unknown » ne cite rien et qu'aucune note n'avance un chiffre absent de la fiche ; puis le code seul calcule le score pondéré, la couverture, le tier (A, B, C, à qualifier quand trop peu est établi, hors ICP sur un critère éliminatoire) et la file de routage (règles de l'ICP, première qui tient). Un juge en contexte vierge vérifie que chaque citation soutient vraiment la réponse et qu'aucun « unknown » ne cache une réponse présente dans la fiche. Le bloc n'écrit dans aucun CRM et ne contacte personne.",
+      "status": "VERIFIED",
+      "check_scripts": 1,
+      "judge": true,
+      "human_gate": false,
+      "fixtures": [
+        "outcome-contract",
+        "rejected",
+        "unconverged",
+        "verified"
+      ],
+      "run": "archon workflow run account-scoring"
+    },
+    {
       "id": "aeo-asset",
       "purpose": "Bloc « aeo-asset » : écrit un actif de contenu du pôle 02 Acquisition & AEO du système d'origine — un article ou une page qui répond à une intention de recherche et que les moteurs de réponse (Perplexity, ChatGPT, Claude) peuvent citer : réponse directe en tête, sections H2 nettes, FAQ, et son bloc JSON-LD Schema.org (type principal + FAQPage). Un agent rédige ; un script applique ce que `schema_validator.py` et la règle du pôle exigeaient (JSON-LD valide, @context schema.org, champs obligatoires par @type, FAQPage ≥ 3 Q/R, hiérarchie des titres, intention restituée, pas de phrase creuse) ; un juge en contexte vierge vérifie que la page répond à l'intention, sans affirmation hors positionnement.",
       "status": "VERIFIED",
@@ -101,6 +116,20 @@
         "verified"
       ],
       "run": "archon workflow run cover-letter"
+    },
+    {
+      "id": "crm-hygiene",
+      "purpose": "Bloc « crm-hygiene » : audite un export CRM (CSV d'opportunités) sans appeler de modèle. Un script relève les doublons (même domaine d'entreprise ou même nom une fois la forme juridique retirée, jamais par un domaine de messagerie grand public), les champs exigés vides (selon l'étape), les affaires ouvertes sans activité récente, les dates de clôture déjà passées, les probabilités hors de la plage de l'étape, les étapes hors pipeline et les e-mails mal formés ; il écrit `hygiene.json` et une liste à cocher `hygiene.md`. Un second script, indépendant du premier, relit l'export et refait chaque constat : une cellule dite vide l'est vraiment, une date dite passée l'est, aucun champ exigé vide ni date passée n'est oublié, chaque groupe de doublons est relié par une clé partagée, les totaux tombent juste. Pas de juge : tout se tranche par le code. Le bloc ne modifie jamais le CRM ; la liste part vers la personne qui corrige.",
+      "status": "VERIFIED",
+      "check_scripts": 2,
+      "judge": false,
+      "human_gate": false,
+      "fixtures": [
+        "outcome-contract",
+        "unconverged",
+        "verified"
+      ],
+      "run": "archon workflow run crm-hygiene"
     },
     {
       "id": "cv-tailor",
@@ -555,5 +584,5 @@
       "run": "archon workflow run studio"
     }
   ],
-  "use_cases": 15
+  "use_cases": 16
 }

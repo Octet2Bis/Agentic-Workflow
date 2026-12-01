@@ -1,0 +1,7 @@
+id,company,domain,contact_email,stage,amount,probability,close_date,last_activity,owner
+OPP-1,Alpha Analytics (fictive),alpha.example,lea.m@alpha.example,Proposal,12000,50,2026-12-20,2026-11-25,Rep A
+OPP-2,"Alpha Analytics SAS",https://www.alpha.example/,,Discovery,,10,,2026-11-20,Rep B
+OPP-3,Bêta SaaS (fictive),beta.example,tom.r@beta.example,Negotiation,8000,95,2026-11-10,2026-09-15,Rep A
+OPP-4,Gamma Retail (fictive),gamma.example,not-an-email,Qualified,,30,,2026-11-28,
+OPP-5,Delta Labs (fictive),delta.example,ana@mail.example,Closed Won,5000,100,2026-10-01,2026-10-01,Rep C
+OPP-6,Epsilon Studio (fictive),epsilon.example,joe@mail.example,Pilot,3000,40,2026-12-01,2026-11-29,Rep C

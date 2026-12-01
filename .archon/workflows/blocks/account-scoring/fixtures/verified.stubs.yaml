@@ -1,0 +1,25 @@
+# Issue « verified » : chaque réponse tient face au code (citations mot pour mot, une réponse
+# par critère), le code a classé, le juge approuve ; le verdict (script réel) rend ok: true
+# avec le classement.
+# attendu: ok=true status=verified
+work:
+  summary: "stub: 3 accounts read; crm and hiring left unknown for two of them"
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "scoring.json" }
+check:
+  ok: true
+  problems: []
+  summary: "stub: 3 accounts read; crm and hiring left unknown for two of them"
+  ranking: "| Account | Tier | Score | Coverage | Queue | Unknown |\n|---|---|---|---|---|---|\n| Alpha Analytics (fictive) (`ACC-1`) | A | 100 | 100 % | AE France | — |\n"
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "scoring.json" }
+  tries: 1
+judge:
+  approved: true
+  reason: "stub: every quote answers its criterion"
+  findings: []
+fixture:
+  expect: completed
+  reached: [judge, verdict]
+  inputs:
+    accounts: "examples/accounts.example.json"
+    icp: "examples/icp.example.json"
+exec-code: true

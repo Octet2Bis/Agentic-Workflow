@@ -1,0 +1,125 @@
+name: crm-hygiene
+description: |
+  Bloc « crm-hygiene » : audite un export CRM (CSV d'opportunités) sans appeler de modèle.
+  Un script relève les doublons (même domaine d'entreprise ou même nom une fois la forme
+  juridique retirée, jamais par un domaine de messagerie grand public), les champs exigés
+  vides (selon l'étape), les affaires ouvertes sans activité récente, les dates de clôture
+  déjà passées, les probabilités hors de la plage de l'étape, les étapes hors pipeline et
+  les e-mails mal formés ; il écrit `hygiene.json` et une liste à cocher `hygiene.md`. Un
+  second script, indépendant du premier, relit l'export et refait chaque constat : une
+  cellule dite vide l'est vraiment, une date dite passée l'est, aucun champ exigé vide ni
+  date passée n'est oublié, chaque groupe de doublons est relié par une clé partagée, les
+  totaux tombent juste. Pas de juge : tout se tranche par le code. Le bloc ne modifie
+  jamais le CRM ; la liste part vers la personne qui corrige.
+
+  Use when: an export of the CRM needs a data-quality pass before a pipeline review, a
+  forecast or a campaign — "audite le CRM", "nettoie le pipeline", "trouve les doublons".
+  NOT for: scoring accounts (account-scoring), writing to the CRM, or enriching records.
+
+model: small
+
+inputs:
+  export:
+    required: true
+    description: Path to the CSV export (one row per opportunity), relative to the run's working directory or absolute.
+  rules:
+    default: ""
+    description: Optional path to a JSON file overriding the default rules (columns, stages and probability ranges, required fields per stage, stale_days, today).
+  out:
+    default: hygiene.json
+    description: File name of the machine report inside the run's artifacts; the checklist is written beside it as hygiene.md.
+
+returns: { node: verdict, outcome: ok }
+
+nodes:
+  # ── 1. Auditer, puis refaire chaque constat par un second script ────────────────────
+  # L'audit est déterministe : un second tour rendrait le même rapport, d'où un seul tour.
+  # Le contrôle ne réutilise pas l'audit ; s'il le contredit, le verdict dit `unconverged`
+  # avec ses problèmes, et le rapport n'est pas présenté comme vérifié.
+  - id: produce
+    loop_group:
+      max_iterations: 1
+      fresh_context: true
+      until_bash: 'ok=$check.output.ok; t=$check.output.tries; [ "$ok" = true ] || [ "$t" -ge 1 ]'
+      nodes:
+        - id: audit
+          script: audit
+          runtime: bun
+          with:
+            export: "$INPUTS.export"
+            rules: "$INPUTS.rules"
+            out: "$INPUTS.out"
+          output_format:
+            type: object
+            properties:
+              summary: { type: string, pattern: '\S' }
+              records: { type: integer, minimum: 0 }
+              findings: { type: integer, minimum: 0 }
+              deliverable:
+                type: object
+                properties:
+                  type: { type: string, enum: [archon_artifact] }
+                  run_id: { type: string }
+                  path: { type: string, pattern: '\S' }
+                required: [type, run_id, path]
+            required: [summary, records, findings, deliverable]
+
+        - id: check
+          script: check
+          runtime: bun
+          depends_on: [audit]
+          with:
+            export: "$INPUTS.export"
+            rules: "$INPUTS.rules"
+            out: "$INPUTS.out"
+            summary: "$audit.output.summary"
+            deliverable: { from: "$audit.output.deliverable" }
+            tries: "$LOOP_PREV.check.output.tries"
+          output_format:
+            type: object
+            properties:
+              ok: { type: boolean }
+              problems: { type: array, items: { type: string } }
+              summary: { type: string }
+              deliverable:
+                type: object
+                properties:
+                  type: { type: string, enum: [archon_artifact] }
+                  run_id: { type: string }
+                  path: { type: string, pattern: '\S' }
+                required: [type, run_id, path]
+              tries: { type: integer, minimum: 1 }
+            required: [ok, problems, summary, deliverable, tries]
+
+  # ── 2. Verdict : le rapport tient face au second script ─────────────────────────────
+  - id: verdict
+    script: verdict
+    runtime: bun
+    depends_on: [produce]
+    trigger_rule: none_failed_min_one_success
+    with:
+      produced: "$produce.output"
+    output_type: block-verdict
+    output_format:
+      type: object
+      properties:
+        ok: { type: boolean }
+        status: { type: string, enum: [verified, unconverged] }
+        summary: { type: string }
+        problems: { type: array, items: { type: string } }
+        findings:
+          type: array
+          items:
+            type: object
+            properties:
+              severity: { type: string, enum: [blocking, minor] }
+              text: { type: string }
+            required: [severity, text]
+        deliverable:
+          type: object
+          properties:
+            type: { type: string, enum: [archon_artifact] }
+            run_id: { type: string }
+            path: { type: string, pattern: '\S' }
+          required: [type, run_id, path]
+      required: [ok, status, summary, problems, findings, deliverable]

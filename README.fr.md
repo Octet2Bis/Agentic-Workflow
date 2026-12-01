@@ -33,6 +33,7 @@ AGENTS.md RULES.md MECHANICS.md POSTURE.md   l'ordre d'autorité ; harness.json 
     decision-makers/                          carrière : à qui écrire (sources publiques) et quoi écrire, rien d’envoyé
     job-triage/                               carrière : langues et salaire extraits avec citations, décision par le code, juge
     outbound-sequence/ aeo-asset/ landing-page/   GTM : séquence email, actif AEO + JSON-LD, landing
+    account-scoring/ crm-hygiene/             RevOps : comptes classés et routés contre l'ICP (le code décide), audit d'un export CRM sans modèle
     veille-fiche/                             veille : fiche Problème / Impact / Recommandation
     implement/ review/                        code : réaliser un plan (⟲ tests), relire un diff
     proofs/               preuves des blocs PROUVÉ (R3)

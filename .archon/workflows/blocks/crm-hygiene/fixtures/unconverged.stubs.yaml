@@ -1,0 +1,21 @@
+# Issue « unconverged » : le second script contredit le rapport (un champ dit vide est
+# rempli). Un seul tour permis, l'audit étant déterministe : `tries` est déjà au plafond.
+# Le verdict (script réel) rend ok: false avec le problème, sans présenter le rapport comme vérifié.
+# attendu: ok=false status=unconverged findings=[]
+audit:
+  summary: "stub: 6 records audited: 9 finding(s)."
+  records: 6
+  findings: 9
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "hygiene.json" }
+check:
+  ok: false
+  problems: ["stub: OPP-1: amount is reported empty but holds \"12000\""]
+  summary: "stub: 6 records audited: 9 finding(s)."
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "hygiene.json" }
+  tries: 1
+fixture:
+  expect: completed
+  reached: [produce, verdict]
+  inputs:
+    export: "examples/crm-export.example.csv"
+exec-code: true

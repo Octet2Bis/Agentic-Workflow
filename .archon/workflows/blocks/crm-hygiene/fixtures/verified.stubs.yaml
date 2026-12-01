@@ -1,0 +1,21 @@
+# Issue « verified » : l'audit rend son rapport, le second script refait chaque constat et
+# les trouve vrais ; le verdict (script réel, exec-code) rend ok: true. Les deux scripts lisent
+# le disque : ils sont stubbés, leurs règles sont testées par .shared/crm-checks.test.ts.
+# attendu: ok=true status=verified
+audit:
+  summary: "stub: 6 records audited (reference date 2026-11-30): 8 finding(s)."
+  records: 6
+  findings: 8
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "hygiene.json" }
+check:
+  ok: true
+  problems: []
+  summary: "stub: 6 records audited (reference date 2026-11-30): 8 finding(s)."
+  deliverable: { type: archon_artifact, run_id: "fixture-run", path: "hygiene.json" }
+  tries: 1
+fixture:
+  expect: completed
+  reached: [produce, verdict]
+  inputs:
+    export: "examples/crm-export.example.csv"
+exec-code: true

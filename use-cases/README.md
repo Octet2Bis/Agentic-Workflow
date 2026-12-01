@@ -223,6 +223,20 @@ cascade de finders / verifiers / investigators sont déjà des chaînes vérifia
 dans le système d'origine et **alimentent** les blocs (le segment ICP de UC-6). Pas de juge à ajouter : le
 code vérifie déjà.
 
+### UC-10b · RevOps : comptes classés et routés, hygiène d'un export CRM — **blocs construits (2026-11-30)**
+
+- **Déclencheur** : à la demande, sur une liste de comptes ou un export CRM (CSV).
+- **Workflow** : bloc `account-scoring` (l'agent répond met / not_met / unknown par critère de
+  l'ICP avec la phrase de la fiche ; le code calcule score, couverture, tier et file ; juge) et
+  bloc `crm-hygiene` (audit sans modèle, puis un second script refait chaque constat).
+- **Critères code** : `scoring-checks.ts` (citations mot pour mot dans la fiche du bon compte,
+  une réponse par critère, calcul du tier et du routage) ; `crm-checks.ts` (doublons, champs
+  exigés, activité, clôtures, probabilités par étape ; chaque constat revérifié).
+- **Critères juge** (`account-scoring` seulement) : la citation répond-elle à la question posée.
+- **Vérification humaine** : la liste classée et la liste à cocher ; rien n'est écrit dans un CRM.
+- **Reste** : brancher `account-scoring` en amont de `company-outreach` (signal → score →
+  dossier → séquence).
+
 ### UC-11 · Activation : séquences d'onboarding — **réutilise `outbound-sequence`**
 
 Même bloc, autres règles (nombre de touches, angles « premier succès », pas de rupture) : passer
