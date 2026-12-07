@@ -6,7 +6,7 @@ Métier : la séquence de cold e-mails du pôle **04 Outbound & CRM** du systèm
 touches < 120 mots, pair-à-pair, un angle neuf par touche, break-up courtois), pour un
 brief + ICP + preuves. Le bloc **n'envoie rien** ; il produit `sequence.md` vérifié.
 
-## Ce que le code vérifie (`.shared/email-checks.ts`, 5 tests)
+## Ce que le code vérifie (`.shared/email-checks.ts`)
 
 Les règles que `email_linter.py` et `ai_slop_linter.py` portaient dans le système d'origine, ici
 dans la boucle : nombre de touches, objet ≤ 60 caractères, corps ≤ 120 mots, aucune variable

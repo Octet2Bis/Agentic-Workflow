@@ -8,7 +8,7 @@
  *   1. `process.env` (toujours, en premier) ;
  *   2. l'entrée `env_file` du système quand elle est donnée (elle remplace alors la chaîne) ;
  *   3. `<dépôt>/.local/secrets.env` (`.local/` n'est jamais versionné) : toutes les clés, depuis la
- *      migration du 2026-11-13 (plus aucune lecture dans Master Plan).
+ *      migration du 2026-11-13 (plus aucune lecture dans le système d’origine).
  * Aucun chemin, aucune valeur de clé n'apparaît dans les sorties des nœuds : seul le NOMBRE
  * de fichiers lus est rendu (`describeEnvChain`).
  */

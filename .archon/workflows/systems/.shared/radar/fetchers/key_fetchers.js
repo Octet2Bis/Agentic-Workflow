@@ -1,6 +1,5 @@
 /**
  * key_fetchers.js — Connecteurs à clé : Jobdatalake, Adzuna, JSearch (+ Apify, voir apify_fetcher.js)
- * Pilier : 02_Assistant_Personnel / Career Ops
  * Les clés arrivent par les options (lues dans .secrets/.env par index.js, par NOM de variable) ;
  * clé absente → { status: 'clé absente (NOM)', jobs: [] }. `get(url, { headers, timeoutMs })`
  * suit le contrat de request.js. Ces API étant injoignables depuis le poste de développement,

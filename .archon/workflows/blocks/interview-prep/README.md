@@ -66,7 +66,7 @@ Une histoire cite d'où elle vient : `- **Source (profil) :** § Expériences > 
 ligne (un extrait d'au moins douze caractères entre « »), ou les deux. Le code les cherche
 dans le profil.
 
-## Ce que le code vérifie (`.shared/interview-checks.ts`, 27 tests ; `scripts/check.test.ts`, 5 tests)
+## Ce que le code vérifie (`.shared/interview-checks.ts` ; `scripts/check.test.ts`)
 
 | Règle | Pourquoi |
 |---|---|

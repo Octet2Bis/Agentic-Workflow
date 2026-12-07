@@ -3,8 +3,8 @@
  * choix des sources (`selectSources`), le crible des offres brutes (`screenJobs` : doublons,
  * offres déjà au tableau, âge maximal (`offerAgeMaxDays`), jury des trois inspecteurs), l'ajout au tableau sans toucher aux
  * lignes existantes (`appendNew`), le bilan des sources (`sourceCounts`) et le rapport que lit
- * le cockpit (`buildReport`). Le code du radar lui-même (connecteurs, jury) est celui de
- * Master Plan, vendu tel quel en CommonJS sous `radar/` (`fetchers/`, `inspectors/`).
+ * le cockpit (`buildReport`). Le code du radar lui-même (connecteurs, jury) est celui du
+ * système d’origine, vendu tel quel en CommonJS sous `radar/` (`fetchers/`, `inspectors/`).
  *
  * Le jury (`runJuryEvaluation`) et le seuil (≥ 75) sont ceux de `live_job_scraper.js` sur la
  * VM, pour que les deux radars retiennent les mêmes offres ; l'objet écrit au tableau a la

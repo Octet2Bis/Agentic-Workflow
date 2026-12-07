@@ -1,6 +1,5 @@
 /**
  * apify_fetcher.js — Acteur Apify greentools~ats-jobs-api en deux temps (lancement, puis collecte)
- * Pilier : 02_Assistant_Personnel / Career Ops
  * L'acteur balaie les pages carrières d'une liste d'entreprises (pas de recherche globale) : on lui
  * passe un bloc tournant de 120 careers_url issues de verified_remote_companies.json (curseur
  * `apify_companies_cursor` dans source_state.json). Un run de 120 sites dépasse un appel synchrone :
@@ -31,7 +30,7 @@ function keywordsFrom(queries = []) {
 }
 
 function baseInput(queries) {
-  return { keywords: keywordsFrom(queries), workplace: 'remote', postedWithinDays: 2, onlyNewJobs: true, stateKey: 'master-plan-radar',
+  return { keywords: keywordsFrom(queries), workplace: 'remote', postedWithinDays: 2, onlyNewJobs: true, stateKey: 'job-radar',
     includeDescription: true, maxJobsPerCompany: 20, maxConcurrency: 10, dedupe: true, discoverCompanies: true };
 }
 

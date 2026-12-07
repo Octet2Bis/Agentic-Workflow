@@ -6,7 +6,7 @@ Porté de la brique `review` du harness v0 de l'opérateur (`archive/harness-v0/
 « relire un diff contre le plan et lister les défauts bloquants, sans corriger ». Le verdict
 est lu par du code (`review.json`), pas par un humain.
 
-## Ce que le code vérifie (`.shared/review-checks.ts`, 6 tests)
+## Ce que le code vérifie (`.shared/review-checks.ts`)
 
 `diff.patch` présent et non vide ; `review.json` : JSON valide, `verdict` ∈ pass | fail,
 `summary` lisible, `findings[]` avec `file` présent dans le diff, `severity` ∈ blocking |

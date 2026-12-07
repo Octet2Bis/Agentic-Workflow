@@ -1,6 +1,5 @@
 /**
  * api_fetchers.js — Connecteurs REST JSON Directs pour Plateformes Ouvertes
- * Pilier : 02_Assistant_Personnel / Career Ops
  * Chaque connecteur renvoie { status, jobs } : un échec HTTP reste visible.
  */
 

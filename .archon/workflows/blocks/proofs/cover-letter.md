@@ -1,7 +1,7 @@
 # Preuve — cover-letter
 
 ## Contrôles
-Chaque règle a refusé un cas mauvais : `blocks/.shared/letter-checks.test.ts` (31 tests : lettre
+Chaque règle a refusé un cas mauvais : `blocks/.shared/letter-checks.test.ts` (lettre
 de plus d'une page, affirmation absente du profil, passage recopié de l'annonce, clôtures de
 gabarit…) et `letter-html.test.ts`, fixtures `rejected` et `unconverged` de
 `blocks/cover-letter/fixtures/`.

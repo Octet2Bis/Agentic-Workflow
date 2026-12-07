@@ -2,7 +2,7 @@
  * Interroge les sources d'offres du candidat et écrit les offres brutes dans les artefacts du
  * run (`radar/raw.json` : `{ fetched_at, run_id, jobs, sources }`). Les sources viennent de
  * `<career_dir>/job_sources.json`, sinon du fichier par défaut du système
- * (`job_sources.default.json`, la 2.1.0 de Master Plan : le résumé le dit) ; l'entrée
+ * (`job_sources.default.json`, la 2.1.0 du système d’origine : le résumé le dit) ; l'entrée
  * `sources` (noms séparés par des virgules) n'en garde que celles-là. `career_taxonomy.json`
  * du dossier carrière est obligatoire (requêtes cibles, séniorité : sans elle tout passerait).
  * Les liens déjà au tableau (`knownLinks`) évitent à LinkedIn de relire des annonces connues.
@@ -59,7 +59,7 @@ const taxonomyPath = join(careerDir, 'career_taxonomy.json');
 const sourcesPath = join(careerDir, 'job_sources.json');
 if (careerDir === '') done(false, 'career_dir is required', [], []);
 else if (!existsSync(careerDir)) done(false, `career_dir not found: ${careerDir}`, [], []);
-else if (!existsSync(taxonomyPath)) done(false, `career_taxonomy.json not found in ${careerDir}: the radar needs the candidate's queries and seniority labels (copy Master Plan's Workspace/career/career_taxonomy.json)`, [], []);
+else if (!existsSync(taxonomyPath)) done(false, `career_taxonomy.json not found in ${careerDir}: the radar needs the candidate's queries and seniority labels (copy the original system's Workspace/career/career_taxonomy.json)`, [], []);
 else {
   try {
     const taxonomy = readJson(taxonomyPath) as Taxonomy;

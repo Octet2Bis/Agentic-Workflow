@@ -7,7 +7,7 @@ travail que le bot Telegram « research » (reels Instagram, liens, notes) ne fa
 le contenu, pas le titre. Produit `fiche.md` (Date, Source, Catégorie ; De quoi s'agit-il,
 Problème, Impact, Recommandation immédiate, Sources, Limites).
 
-## Ce que le code vérifie (`.shared/veille-checks.ts`, 4 tests)
+## Ce que le code vérifie (`.shared/veille-checks.ts`)
 
 Sections ; `Date` ISO valide et pas future ; `Source` = la ressource d'entrée ; `Catégorie`
 dans la liste de `research_graph.json` ; chaque source avec URL et date ; recommandation qui

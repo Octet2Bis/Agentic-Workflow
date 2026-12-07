@@ -46,7 +46,7 @@ offer + profile (+ CV, pitch, remarques) ─▶ write_letter ─▶ letter.md + 
   comme celui des autres blocs. Le run n'échoue que sur une erreur (modèle, script) ; un
   verdict absent se lit alors `null` chez l'appelant (`if_skipped: null`).
 
-## Ce que le code vérifie (`.shared/letter-checks.ts`, `.shared/letter-html.ts`, 36 tests)
+## Ce que le code vérifie (`.shared/letter-checks.ts`, `.shared/letter-html.ts`)
 
 | Règle | Pourquoi |
 |---|---|

@@ -1,6 +1,5 @@
 /**
  * source_state.js — État persistant des sources (cadence, curseurs, run Apify en cours)
- * Pilier : 02_Assistant_Personnel / Career Ops
  * Fichier : Workspace/career/source_state.json — { [nom de source]: dernierAppelIso, ...curseurs }.
  * Jamais de secret ici : uniquement des horodatages, des index et des identifiants de run.
  */

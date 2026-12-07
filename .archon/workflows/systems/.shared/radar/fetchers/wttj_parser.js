@@ -1,6 +1,5 @@
 /**
  * wttj_parser.js — Analyse des cartes d'offres de la page « emploi télétravail » de WTTJ
- * Pilier : 02_Assistant_Personnel / Career Ops
  * Ordre de préférence : JSON-LD (JobPosting / ItemList) si la page en sert, sinon les cartes HTML
  * découpées autour des liens /fr/companies/{org}/jobs/{slug}. Le balisage exact de WTTJ n'ayant pas
  * pu être relu depuis le conteneur, l'analyse HTML ne dépend d'aucun nom de classe : seulement des

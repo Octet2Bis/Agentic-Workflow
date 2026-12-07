@@ -1,6 +1,5 @@
 /**
  * rss_fetchers.js — Connecteurs RSS XML Légers (Jobspresso, WeWorkRemotely)
- * Pilier : 02_Assistant_Personnel / Career Ops
  * Chaque connecteur renvoie { status, jobs }.
  */
 

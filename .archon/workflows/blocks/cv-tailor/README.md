@@ -35,7 +35,7 @@ offer + profile ─▶ work (Drafter) ─▶ CV.md, pitch.md, candidate.json ─
   n'échoue que sur une erreur (modèle, script) ; un verdict absent se lit alors `null` chez
   l'appelant (`if_skipped: null`).
 
-## Ce que le code vérifie (`.shared/cv-checks.ts`, 21 tests)
+## Ce que le code vérifie (`.shared/cv-checks.ts`)
 
 | Règle | Pourquoi |
 |---|---|

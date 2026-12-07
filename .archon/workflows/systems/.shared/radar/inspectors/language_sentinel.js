@@ -1,6 +1,5 @@
 /**
  * SENTINELLE LINGUISTIQUE & JURIDIQUE (Inspecteur 1)
- * Pilier : 02_Assistant_Personnel (< 70 lignes)
  * Contrat : Vérifie statistiquement par N-grams que la langue de travail est 100% FR ou EN.
  */
 

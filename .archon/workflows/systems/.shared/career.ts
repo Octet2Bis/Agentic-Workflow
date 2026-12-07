@@ -160,7 +160,7 @@ export function postingText(html: string, max = 8000): string {
   return [title, visibleText(description, max), visibleText(criteria, 1000)].filter(Boolean).join('\n').slice(0, max);
 }
 
-/** Les noms de fichiers que `career_bot_engine.js` (Master Plan) lit dans applications/<slug>/. */
+/** Les noms de fichiers que `career_bot_engine.js` (système d’origine) lit dans applications/<slug>/. */
 export function applicationFileNames(candidateName: string, slug: string): { cv: string; pitch: string; contact: string; receipt: string; pdf: string; letter: string; letterPdf: string } {
   const name = candidateName.trim().replace(/[^\p{L}\p{N}]+/gu, '_').replace(/^_+|_+$/g, '') || 'Candidat';
   return {
@@ -214,7 +214,7 @@ export interface Outcome {
   summary: string;
 }
 
-/** Les derniers problèmes d'un verdict, pour que le résumé écrit dans Master Plan dise pourquoi. */
+/** Les derniers problèmes d'un verdict, pour que le résumé écrit dans le système d’origine dise pourquoi. */
 function lastProblems(verdict: BlockVerdict): string {
   const problems = (verdict.problems ?? []).filter((problem) => typeof problem === 'string' && problem.trim() !== '');
   return problems.length > 0 ? ` Last problems: ${problems.slice(0, 3).join('; ')}.` : '';

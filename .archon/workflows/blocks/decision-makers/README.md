@@ -81,7 +81,7 @@ recrutement, fondateur en dernier recours dans une petite structure) ; il peut �
 valent alors `""` (messages à l'équipe de recrutement). `domain` est l'hôte nu du site de
 l'entreprise ; `to` est le nom exact d'une personne listée.
 
-## Ce que le code vérifie (`.shared/contact-checks.ts`, 29 tests ; `scripts/check.test.ts`, 9 tests)
+## Ce que le code vérifie (`.shared/contact-checks.ts` ; `scripts/check.test.ts`)
 
 | Règle | Pourquoi |
 |---|---|

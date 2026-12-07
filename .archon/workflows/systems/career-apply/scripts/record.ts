@@ -1,5 +1,5 @@
 /**
- * Clôt le run côté Master Plan : écrit D'ABORD le statut dans `pending_gold_jobs.json`
+ * Clôt le run côté système d’origine : écrit D'ABORD le statut dans `pending_gold_jobs.json`
  * (écriture atomique), puis recopie le dossier vérifié dans `applications/<slug>/` sous les
  * noms que le bot Telegram lit, dépose le reçu et ajoute une ligne à `applications_log.csv`.
  * Le statut passe avant les copies : un fichier verrouillé (un PDF ouvert sous Windows) ne

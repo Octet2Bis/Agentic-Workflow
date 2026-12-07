@@ -1,6 +1,6 @@
 /**
- * Contrôles déterministes d'un actif de contenu AEO/SEO (pôle 02 Acquisition & AEO de
- * Master Plan) : un article ou une page en Markdown qui embarque son bloc JSON-LD
+ * Contrôles déterministes d'un actif de contenu AEO/SEO (pôle 02 Acquisition & AEO du
+ * système d’origine) : un article ou une page en Markdown qui embarque son bloc JSON-LD
  * Schema.org. Reprend l'esprit de `schema_validator.py` (contexte, @type connu, champs
  * obligatoires par type) et ajoute la hiérarchie des titres, la FAQ, l'intention
  * restituée et l'absence de phrases creuses. Purs, testés.

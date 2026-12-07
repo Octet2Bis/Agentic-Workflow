@@ -1,7 +1,7 @@
 # Preuve — cv-tailor
 
 ## Contrôles
-Chaque règle a refusé un cas mauvais : `blocks/.shared/cv-checks.test.ts` (29 tests : mots-clés
+Chaque règle a refusé un cas mauvais : `blocks/.shared/cv-checks.test.ts` (mots-clés
 absents, chiffre absent du profil, téléphone ou e-mail manquant, reste de gabarit…), fixtures
 `rejected` et `unconverged` de `blocks/cv-tailor/fixtures/`.
 

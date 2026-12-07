@@ -2,7 +2,7 @@
  * Crible les offres brutes de `collect` (`radar/raw.json`) sans modèle : doublons entre elles
  * (lien, puis entreprise|titre), offres déjà au tableau (lien ou id), offres publiées il y a
  * plus de `offre_age_max_jours` jours (`criteres.json` du dossier carrière, 7 par défaut ; date
- * illisible : gardée), jury des trois inspecteurs de Master Plan (langue, télétravail,
+ * illisible : gardée), jury des trois inspecteurs du système d’origine (langue, télétravail,
  * séniorité) avec la taxonomie du candidat, score ≥ 75 (`screenJobs`, `.shared/radar.ts`). Écrit `radar/qualified.json` (objets prêts
  * pour le tableau, forme de la VM) et `radar/rejected.json` (une raison par offre). Ne touche
  * ni au tableau ni au dossier carrière.

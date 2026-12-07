@@ -5,7 +5,7 @@ Statut : voir `blocks/REGISTRY.md`, seule source des statuts (`RULES.md` R3).
 Métier : la page de conversion du pôle **03 Expérimentation & CRO** du système d'origine — un
 fichier `index.html` autonome, une promesse, un CTA, le DataLayer posé avant la mise en ligne.
 
-## Ce que le code vérifie (`.shared/landing-checks.ts`, 6 tests)
+## Ce que le code vérifie (`.shared/landing-checks.ts`)
 
 La règle du pôle (« isolation : un `index.html` autonome ; conformité analytics : conteneur
 DataLayer et événement `click_cta` ») et la règle anti-slop visuel, dans la boucle :

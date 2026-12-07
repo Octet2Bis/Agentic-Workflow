@@ -1,5 +1,5 @@
 /**
- * Contrôles déterministes d'une séquence de cold e-mails (pôle 04 Outbound de Master Plan),
+ * Contrôles déterministes d'une séquence de cold e-mails (pôle 04 Outbound du système d’origine),
  * dans l'esprit de `email_linter.py` et `ai_slop_linter.py` : nombre de touches, objet court,
  * corps ≤ N mots, pas de variable de gabarit non résolue, pas de mot déclencheur de spam, pas
  * de ponctuation agressive, une question (CTA) par touche, des angles distincts, un break-up

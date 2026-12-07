@@ -1,7 +1,6 @@
 /**
  * query_picker.js — Les requêtes des sources interrogées par mot-clé (Adzuna, Jobgether, JSearch,
  * Jobdatalake quand son adresse porte {keyword}), avec un curseur tournant
- * Pilier : 02_Assistant_Personnel / Career Ops
  *
  * Avant le 2026-10-23, ces sources prenaient les premières `search_queries` de la taxonomie,
  * toujours les mêmes, souvent en français (« chargé de revops ») : Adzuna rendait 0 offre sur

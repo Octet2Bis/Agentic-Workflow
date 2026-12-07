@@ -6,7 +6,7 @@ Métier : l'actif de contenu du pôle **02 Acquisition & AEO** du système d'ori
 article qui répond à une intention de recherche, citable par les moteurs de réponse, avec
 son bloc JSON-LD Schema.org. Produit `asset.md` (Markdown + ```json JSON-LD en fin de fichier).
 
-## Ce que le code vérifie (`.shared/aeo-checks.ts`, 4 tests)
+## Ce que le code vérifie (`.shared/aeo-checks.ts`)
 
 Ce que `schema_validator.py` et la règle du pôle (« tout actif inclut son JSON-LD validé »)
 exigeaient, dans la boucle : JSON-LD qui parse, `@context` schema.org, `@type` connu, champs

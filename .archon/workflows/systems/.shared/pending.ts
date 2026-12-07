@@ -1,5 +1,5 @@
 /**
- * Le fichier `pending_gold_jobs.json` de Master Plan est le tableau de tâches du cas
+ * Le fichier `pending_gold_jobs.json` du système d’origine est le tableau de tâches du cas
  * d'usage carrière : NEW = VALIDATED (le candidat a dit oui sur Telegram), PICKED UP =
  * APPLYING, DONE = APPLIED / APPLY_UNPROVEN / APPLY_FAILED / TAILORED. Règles pures : prendre
  * (VALIDATED → APPLYING, par le listener ou par un run career-apply lancé à la main :

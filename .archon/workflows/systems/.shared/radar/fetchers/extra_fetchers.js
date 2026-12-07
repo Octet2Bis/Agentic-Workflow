@@ -1,7 +1,6 @@
 /**
  * extra_fetchers.js — Sources de plus : Freehire (freehire.me) et la recherche
  * publique de Workable (jobs.workable.com)
- * Pilier : 02_Assistant_Personnel / Career Ops
  * Même contrat que board_fetchers.js : { status, jobs }, ne lève jamais, `get(url, timeoutMs)` injectable.
  * Pas de filtre de fraîcheur ni d'intitulé ici (le radar les applique) : la fenêtre est demandée au
  * serveur (posted_within_days / day_range). Verdicts robots / CGU : EXTRA_SOURCES.md. Station F : non
@@ -14,7 +13,7 @@ const { hashStr, stripHtml, toIsoDay, sleep, ENTREPRISE_INCONNUE } = common;
 const { fullDescriptionField } = require('./full_description');
 
 // Freehire demande un User-Agent qui nomme le projet (robots.txt, llms.txt) ; sans clé = usage personnel.
-const FREEHIRE_HEADERS = { 'User-Agent': 'master-plan-radar/1.0 (recherche d\'emploi personnelle)', Accept: 'application/json' };
+const FREEHIRE_HEADERS = { 'User-Agent': 'job-radar/1.0', Accept: 'application/json' };
 // Agrégateurs que le radar lit déjà ailleurs, ou republieurs à extrait seul (liste de freehire_search.py, réduite).
 const FREEHIRE_EXCLUDE = ['jobicy', 'remoteok', 'weworkremotely', 'workingnomads', 'jobspresso', 'arbeitnow', 'himalayas', 'adzuna',
   'wttj', 'whatjobs-fr', 'whatjobs-uk', 'whatjobs-es', 'whatjobs-de', 'whatjobs-nl', 'whatjobs-it', 'telegram', 'startupjobs'];

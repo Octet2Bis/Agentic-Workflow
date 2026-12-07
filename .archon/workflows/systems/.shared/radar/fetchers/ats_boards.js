@@ -1,6 +1,5 @@
 /**
  * ats_boards.js — Tableaux publics des employeurs (Greenhouse, Lever, Ashby), lus métier d'abord
- * Pilier : 02_Assistant_Personnel / Career Ops
  * Au lieu d'attendre qu'un agrégateur reprenne une offre (souvent en retard, souvent un repost), on lit
  * directement les tableaux d'offres publics des entreprises. L'« univers » est la liste des identifiants
  * de tableaux publiée par Feashliaa/job-board-aggregator (CC BY-NC 4.0 : usage personnel, attribution
@@ -26,7 +25,7 @@
  * (`remote_max_per_cycle` par cycle, les plus anciens d'abord) ; les `partiel`, quand le bloc tournant
  * de l'univers repasse ; une entreprise non relue depuis `remote_forget_days` jours sort du registre.
  * L'index des entreprises 100 % remote suivies (<career>/verified_remote_companies.json, écrit par
- * remote_company_indexer.js de Master Plan : id, name, careers_url, remote_status) entre aussi : son
+ * remote_company_indexer.js du système d’origine : id, name, careers_url, remote_status) entre aussi : son
  * tableau Greenhouse, Lever ou Ashby est cherché (lien de la page carrières, sinon l'id et le nom
  * essayés comme identifiants de tableau ; `index_probe_per_cycle` entreprises par cycle, résultat dans
  * <career>/remote_index_ats.json, réessai après `index_retry_days` jours) ; trouvé, il est lu comme une

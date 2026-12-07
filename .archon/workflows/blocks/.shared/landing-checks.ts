@@ -1,5 +1,5 @@
 /**
- * Contrôles déterministes d'une landing page (pôle 03 Expérimentation & CRO de Master Plan) :
+ * Contrôles déterministes d'une landing page (pôle 03 Expérimentation & CRO du système d’origine) :
  * un seul fichier HTML autonome, DataLayer et événement `click_cta` présents (règle du pôle),
  * un seul CTA primaire, tokens CSS, pas de flou décoratif (règle anti-slop visuel), méta de
  * base, un H1, pas de lorem ipsum, taille bornée. Purs, testés.

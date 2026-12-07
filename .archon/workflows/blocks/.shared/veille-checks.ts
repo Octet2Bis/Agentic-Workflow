@@ -1,5 +1,5 @@
 /**
- * Contrôles déterministes d'une fiche de veille (pôle 03 Recherche & veille de Master Plan,
+ * Contrôles déterministes d'une fiche de veille (pôle 03 Recherche & veille du système d’origine,
  * et le bot Telegram « research » qui indexe les reels Instagram et les liens) : sections,
  * date valide, source conservée, catégorie connue, sources avec URL et date, recommandation
  * qui nomme un pilier, aucune phrase du gabarit automatique. Purs, testés.

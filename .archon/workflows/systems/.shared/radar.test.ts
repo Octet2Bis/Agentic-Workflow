@@ -119,9 +119,9 @@ describe('screenJobs : doublons, tableau, jury, seuil', () => {
     expect(camille.qualified.map((q) => q.id)).toEqual(['J']);
     expect(String(camille.qualified[0]!.jury_verdict)).toContain('mode de travail indifférent');
     expect(camille.rejected[0]!.reason).toContain('hors domaine du candidat');
-    const antoine = screenJobs([onsite], taxonomy, []);
-    expect(antoine.qualified).toEqual([]);
-    expect(antoine.rejected[0]!.reason).toContain('Remote non établi');
+    const operateur = screenJobs([onsite], taxonomy, []);
+    expect(operateur.qualified).toEqual([]);
+    expect(operateur.rejected[0]!.reason).toContain('Remote non établi');
   });
   test('le seuil 75 s’applique à un jury injecté ; tri par score décroissant ; offre sans lien écartée', () => {
     const scores: Record<string, number> = { A: 80, B: 70, C: 95 };

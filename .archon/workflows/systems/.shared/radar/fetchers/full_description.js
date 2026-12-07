@@ -1,6 +1,5 @@
 /**
  * full_description.js — La description complète d'une annonce, quand la source la donne
- * Pilier : 02_Assistant_Personnel / Career Ops
  * `description` reste le résumé de 400 caractères que lit le jury (inchangé, parité VM) ;
  * `description_full` porte le texte entier de l'annonce (HTML retiré, paragraphes gardés,
  * 15 000 caractères au plus) pour que le tri (career-triage) lise l'annonce même quand la page

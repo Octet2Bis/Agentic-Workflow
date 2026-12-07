@@ -1,6 +1,5 @@
 /**
  * linkedin_fetcher.js — Connecteur LinkedIn Guest API avec Rotation Round-Robin
- * Pilier : 02_Assistant_Personnel / Career Ops
  * Renvoie { status, jobs } : status est le premier code non-200 rencontré.
  *
  * Description complète : relue pour CHAQUE annonce dont le lien n'est pas encore connu

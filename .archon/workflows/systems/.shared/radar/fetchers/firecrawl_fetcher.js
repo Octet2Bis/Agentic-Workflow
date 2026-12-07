@@ -1,6 +1,5 @@
 /**
  * firecrawl_fetcher.js — Connecteur Firecrawl Search
- * Pilier : 02_Assistant_Personnel / Career Ops
  * Renvoie { status, jobs }.
  */
 

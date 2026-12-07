@@ -96,7 +96,7 @@ timer ──▶ claim (VALIDATED → APPLYING) ──▶ run (workflow: career-a
    continue de lire `applications/<slug>/`.
 2. Le timer : `triggers/career-listener.schedule.json` (toutes les 10 min), enregistré avec
    `archon trigger fire --config` depuis le Planificateur de tâches Windows.
-3. Les offres vivent sur la VM Oracle (le bot y tourne) : le branchement local (hors du dépôt public)
+3. Les offres vivent sur la VM (le bot y tourne) : le branchement local (hors du dépôt public)
    rapatrie `Workspace/career` avant le tour et le renvoie après, avec les mêmes `scp` que
    `pull_from_vm.ps1` / `sync_to_vm.ps1` (le `push` tourne pendant le tour, sous le verrou du
    tableau). `pending_gold_jobs.json` n'y est jamais écrasé : les

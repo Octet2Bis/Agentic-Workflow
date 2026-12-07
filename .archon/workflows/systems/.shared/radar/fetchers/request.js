@@ -1,6 +1,5 @@
 /**
  * request.js — Requête HTTP(S) générique (GET / POST, en-têtes, corps JSON)
- * Pilier : 02_Assistant_Personnel / Career Ops
  * Même contrat que common.fetchUrl : ne rejette jamais, résout { status, data } avec
  * status = code HTTP, 'erreur réseau', 'timeout' ou 'url invalide'.
  * Les en-têtes de l'appelant complètent common.DEFAULT_HEADERS (clés API passées par l'appelant,

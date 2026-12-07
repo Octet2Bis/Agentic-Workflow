@@ -1,6 +1,5 @@
 /**
  * JURY D'INSPECTEURS SPÉCIALISÉS — CASCADE FAIL-FAST (Node.js 24)
- * Pilier : 02_Assistant_Personnel / Career Ops (< 110 lignes)
  * Trois inspecteurs : langue, télétravail, séniorité. Un seul refus disqualifie.
  */
 

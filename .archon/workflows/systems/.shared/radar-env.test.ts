@@ -3,7 +3,7 @@ import { join, resolve } from 'node:path';
 import { REPO_ROOT, describeEnvChain, envCandidates, existingEnvFiles } from './radar-env.ts';
 
 describe('radar-env : la chaîne des fichiers de clés', () => {
-  test('par défaut : .local/secrets.env du dépôt seulement (plus rien dans Master Plan depuis le 2026-11-13)', () => {
+  test('par défaut : .local/secrets.env du dépôt seulement (plus rien dans le système d’origine depuis le 2026-11-13)', () => {
     const career = join('/mp', '02_Assistant_Personnel', 'Workspace', 'career');
     expect(envCandidates({ careerDir: career, repoRoot: '/repo' })).toEqual([join('/repo', '.local', 'secrets.env')]);
   });

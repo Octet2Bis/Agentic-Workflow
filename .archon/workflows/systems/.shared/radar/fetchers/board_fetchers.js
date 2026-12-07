@@ -1,6 +1,5 @@
 /**
  * board_fetchers.js — Connecteurs sans clé : Jobgether, Growth.Talent, Jobicy, EU Remote Jobs, WTTJ
- * Pilier : 02_Assistant_Personnel / Career Ops
  * Chaque connecteur renvoie { status, jobs } et ne lève jamais. `get(url, timeoutMs)` suit le
  * contrat de common.fetchUrl (injectable en test). Formes de réponse relues sur des réponses réelles
  * du 2026-10-23 (fixtures sous ./test).

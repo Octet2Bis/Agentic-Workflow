@@ -1,6 +1,5 @@
 /**
  * CALIBREUR DE SÉNIORITÉ & SCOPE (Inspecteur 3)
- * Pilier : 02_Assistant_Personnel (< 70 lignes)
  * Contrat : Vérifie que le niveau exigé est strictement de 1 à 3 ans et dans le domaine Growth / Marketing.
  * Un autre candidat donne ses propres mots de domaine (`core_domains` de sa taxonomie) ; sans
  * eux, ce sont ceux par défaut ci-dessous.

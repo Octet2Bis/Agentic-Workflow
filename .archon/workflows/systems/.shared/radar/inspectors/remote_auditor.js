@@ -1,6 +1,5 @@
 /**
  * AUDITEUR REMOTE & TERRITORIAL (Inspecteur 2)
- * Pilier : 02_Assistant_Personnel
  * Contrat : écarte toute mention de présentiel ; sinon, s'appuie sur la déclaration de la source
  * (champ remote_declared posé par le connecteur, remote_basis nommant qui le déclare quand ce
  * n'est pas la source elle-même) ou sur une mention remote explicite.
